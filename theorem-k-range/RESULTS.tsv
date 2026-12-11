@@ -1,0 +1,3 @@
+file	sha256	RESULT line of our run (12 December 2026), verbatim
+CertB_s44_RED.lean	974a7307009b402d4e5b408174064286cc98124dce16016496b1a58f10b2745d	RESULT CertB_s44_RED.lean rc=1 errors=2 sorry=1 secs=987 axioms=dependsonaxioms:[propext,sorryAx,Classical.choice,Quot.sound]
+CertB_s44.lean	d1140576159ac5486d9f5d7ee492da0fd66f9b48316c8d1ca1c37b4a9402f520	RESULT CertB_s44.lean rc=0 errors=0 sorry=0 secs=1830 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
