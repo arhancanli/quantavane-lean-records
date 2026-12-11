@@ -1,0 +1,4 @@
+covering/build/
+.claude-flow/
+.swarm/
+ruvector.db

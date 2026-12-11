@@ -1,0 +1,36 @@
+G4     kaggle_c1                          sha256=24b64c9835ca0fcc n=82232 audit=chunks_passed=14 failed=0 ledger_chunks=0 sources_match=True tar_unreadable=0 red=117/117 rejected
+G4     kaggle_g1                          sha256=f91c3383256eacc4 n=106564 audit=chunks_passed=19 failed=0 ledger_chunks=0 sources_match=True tar_unreadable=0 red=114/114 rejected
+G4     kaggle_t2                          sha256=c9760a654fe1695f n=258051 audit=chunks_passed=56 failed=0 ledger_chunks=0 sources_match=True tar_unreadable=0 red=339/339 rejected
+G4     kaggle_t4                          sha256=4b430eecb6d8ca2c n=537114 audit=chunks_passed=14 failed=0 ledger_chunks=0 sources_match=True tar_unreadable=0 red=129/129 rejected
+G4     local_m1                           sha256=bcedb4c8c709bbd1 n=14113 audit=chunks_passed=1 failed=0 ledger_chunks=8 sources_match=True tar_unreadable=1 red=75/75 rejected
+G4     local_m2                           sha256=a65fde156a946b97 n=0 audit=chunks_passed=0 failed=0 ledger_chunks=0 sources_match=True tar_unreadable=0 red=306/306 rejected
+LEDGER g4_counted.jsonl                   sha256=bcf245cfaef9d2c1 runs=['local_m1']
+PREFIX g4_counted_prefixes.txt            sha256=68e9c6e2f74c074d lines=1158211
+PREFIX union lines=1158211 distinct=1158211 counted=998074 (G4 998074 + G4Y 0) unexplained=160137 distinct_ok=True
+S7     s7_batch10_build.jsonl             sha256=e1acf858287b681c n=0 audit=build log (BUILT_STANDARD) red=see family line
+S7     s7_batch2_build.jsonl              sha256=b017f72b704ecfd5 n=0 audit=build log (BUILT_STANDARD) red=see family line
+S7     s7_batch3_build.jsonl              sha256=e1077d853c9342e1 n=0 audit=build log (BUILT_STANDARD) red=see family line
+S7     s7_batch4_build.jsonl              sha256=c7adcda90cd73e26 n=0 audit=build log (BUILT_STANDARD) red=see family line
+S7     s7_batch5_build.jsonl              sha256=1f1d0f5c83c25630 n=0 audit=build log (BUILT_STANDARD) red=see family line
+S7     s7_batch6_build.jsonl              sha256=819154877f196ba6 n=0 audit=build log (BUILT_STANDARD) red=see family line
+S7     s7_batch7_build.jsonl              sha256=d81bef68c68d0601 n=0 audit=build log (BUILT_STANDARD) red=see family line
+S7     s7_batch8_build.jsonl              sha256=d1992dc9a7a9fac0 n=0 audit=build log (BUILT_STANDARD) red=see family line
+S7     s7_batch9_build.jsonl              sha256=51cb1d77a7d6d896 n=0 audit=build log (BUILT_STANDARD) red=see family line
+S7     s7_heavy_build.jsonl               sha256=9fd7e0993031073a n=0 audit=build log (BUILT_STANDARD) red=see family line
+S7     stage7_queue.json                  sha256=8d83e9ef6b59c788 n=0 audit=queue / red source red=-
+S7     stage7_kaggle_queue.json           sha256=76d9c3257ae8f351 n=0 audit=queue / red source red=-
+S7     red5_queue.json                    sha256=f6f5c25aa102a5e3 n=0 audit=queue / red source red=-
+S7     red5b_queue.json                   sha256=e6d3e41a1989cd70 n=0 audit=queue / red source red=-
+S7     s5_red_build.jsonl                 sha256=23656237aac18bc9 n=0 audit=queue / red source red=-
+S7     s5_redb_build.jsonl                sha256=80c4f2d02c148ec7 n=0 audit=queue / red source red=-
+S7    OEIS formula statements: 6901 (entries 3972; families 11, red_ok 9)
+SG     sG_build.jsonl                     sha256=0e74d6281cde9fc7 n=21430 audit=packs_built=537 red=30/30 failed ok=True
+SG     stageG_queue.json                  sha256=07da44b11cdc751b n=0 audit=queue red=-
+SG     sG_red_build.jsonl                 sha256=9255b1510d8054fa n=0 audit=red log red=-
+CAR    G2                                 sha256=d43068ff561e9481 n=9347 audit=packs=468 not_built=1 queue_sha=2259aa323b25d73d red=30/30 failed ok=True
+CAR    G3_101_110                         sha256=9c76a9f7ab2c86c1 n=611 audit=packs=62 not_built=0 queue_sha=133a8470ea4664cf red=30/30 failed ok=True
+CAR    G3_111_120                         sha256=48d831e1f3c288d6 n=222 audit=packs=23 not_built=0 queue_sha=0c4815fcabaf9261 red=30/30 failed ok=True
+CAR    G3_121_130                         sha256=7cf539982be69fde n=60 audit=packs=6 not_built=0 queue_sha=5a22b9f33e42a2fe red=30/30 failed ok=True
+CAR    G3_131_140                         sha256=MISSING n=0 audit=packs=0 not_built=0 queue_sha=MISSING red=0/0 failed ok=False
+EXT    sX_build.jsonl                     sha256=eaf970b3a4cc6dbe n=48 audit=built=48 red={"X1": [3, 3], "X2": [3, 3], "X2C": [3, 3], "X3": [3, 3]}
+TOTAL statements=1036693 = G4 998074 + G4Y 0 + OEIS s7 6901 + stageG 21430 + carrier 10240 + extensions 48

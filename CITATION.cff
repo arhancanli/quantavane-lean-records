@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "Lean-checked records from Quantavane"
+abstract: "Covering designs with fewer blocks than the best known when found, each with a Lean 4 file whose kernel check proves the covering property and block count, plus the audit summary of our Lean-checked statement counts."
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+license: CC-BY-4.0
+date-released: 2026-12-12
+url: "https://quantavane.com"
+repository-code: "https://github.com/arhancanli/quantavane-lean-records"
+keywords:
+  - covering designs
+  - combinatorial designs
+  - Lean 4
+  - formal verification
