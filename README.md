@@ -1,6 +1,6 @@
 # Lean-checked records (Quantavane)
 
-Arhan Canli (Quantavane). Licence CC BY 4.0. Four parts.
+Arhan Canli (Quantavane). Licence CC BY 4.0. Parts listed below.
 
 ## 1. Covering designs checked in Lean 4 (`covering/`)
 
@@ -279,6 +279,15 @@ solver returned UNKNOWN in 45 s).
 - Independent second check in plain Python: `python3 erdos-1159/check1159_pgq.py erdos-1159/Erdos1159PG11.lean 4` (reads D
   and S from the Lean text; every two points on exactly one line; loads 1..4; prints `RESULT PASS`).
 - `erdos-1159/RESULTS_PG11.txt`: sha256 of each file and the RESULT lines of our run, verbatim.
+
+## 7. Davenport constant: D(C_6^13) >= 67, checked in Lean 4 with Mathlib (`davenport-c6-13/`)
+
+`C6Main.d_C6_13 : ∃ s : Fin 66 → (Fin 13 → ZMod 6), C6Glue.ZSF s`: a 66-term sequence over C_6^13 with no nonempty
+zero-sum subsequence, so D(C_6^13) >= 67 = 5*13 + 2. Axioms [propext, Classical.choice, Quot.sound]; no `sorry`, no
+`native_decide`. This gives D(C_6^r) > 5r + 1 from r = 13 on (Gao, Geroldinger, Wang and Zeng, arXiv 2611.24775:
+r >= 23); only the r = 13 statement is in Lean. The proof glues a 20-term and two 25-term zero-sum-free sequences
+(each checked by a kernel-evaluated subset-sum computation) along two explicit homomorphisms. Details, red controls,
+the certificate and the build script are in `davenport-c6-13/README.md`.
 
 ## Cite
 

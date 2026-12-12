@@ -1,0 +1,8 @@
+# RESULT lines of our runs (Lean 4 v4.35.0, Mathlib 56a00585), copied verbatim from our build log; local paths shortened to the file name.
+2026-12-12 13:51:59 RESULT C6Glue rc=0 secs=212 maxrss=4886069248 errors=0 stdaxioms=2 sorry=0 native=0 firsterr=
+2026-12-12 14:27:17 RESULT C6V rc=0 secs=76 maxrss=6960431104 errors=0 stdaxioms=5 sorry=0 native=0 firsterr=
+2026-12-12 14:57:13 RESULT C6T rc=0 secs=148 maxrss=7670284288 errors=0 stdaxioms=5 sorry=0 native=0 firsterr=
+2026-12-12 18:17:16 RESULT C6Hom rc=0 secs=1407 maxrss=2951102464 errors=0 stdaxioms=3 sorry=0 native=0 firsterr=
+2026-12-12 19:31:44 RESULT C6Main rc=0 secs=1562 maxrss=2218786816 errors=0 stdaxioms=1 sorry=0 native=0 firsterr=
+2026-12-12 19:32:36 RESULT C6Main_red rc=1 secs=52 maxrss=5671682048 errors=1 stdaxioms=0 sorry=0 native=0 firsterr=C6Main_red.lean:3:51: error: unsolved goals
+2026-12-12 19:50:29 RESULT C6Main_red2 rc=142 secs=570 maxrss=2343272448 errors=0 stdaxioms=0 sorry=0 native=0 firsterr=  (stopped by the time limit while loading Mathlib; to be re-run)
