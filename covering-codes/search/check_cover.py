@@ -5,7 +5,7 @@ import sys, numpy as np
 W=[l.strip() for l in open(sys.argv[1]) if l.strip()]; R=int(sys.argv[2]); n=len(W[0])
 assert all(len(w)==n and set(w)<={'0','1'} for w in W) and n<=28
 C=sorted({int(w[::-1],2) for w in W})
-d=np.full(1<<n,255,np.uint8); d[np.array(C,dtype=np.int64)]=0
+d=np.full(1<<n,120,np.uint8)  # 120, not 255: b+1 must not wrap in uint8; d[np.array(C,dtype=np.int64)]=0
 for j in range(n):
     v=d.reshape(-1,2,1<<j); a=v[:,0,:].copy(); b=v[:,1,:]
     v[:,0,:]=np.minimum(a,b+1); v[:,1,:]=np.minimum(b,a+1)
