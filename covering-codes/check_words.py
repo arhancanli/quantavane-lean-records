@@ -17,6 +17,7 @@ CODES = [('K15_3', 15, 3, 104, 'codes/K2_15_3/K15_3_9414860_M104.txt'),
          ('K22_7', 22, 7, 48, 'codes/K2_22_7/K2_22_7_507629125_M48.txt'),
          ('K22_4S', 22, 4, 1408, 'codes/K2_22_4/K22_4_M1408.txt'),
          ('K26_5A', 26, 5, 4056, 'codes/K2_26_5/K26_5_ADS_K15_3x12_2_M4056.txt'),
+         ('K26_5B', 26, 5, 3948, 'codes/K2_26_5/K26_5_ads180x44_M3948L.txt'),
          ('K28_6A', 28, 6, 3328, 'codes/K2_28_6/K28_6_ADS_K15_3x14_3_M3328.txt'),
          ('K16_3', 16, 3, 190, 'codes/K2_16_3/K16_3L_230877172_M190.txt'),
          ('K16_3B', 16, 3, 187, 'codes/K2_16_3/K16_3N_352915320_M187.txt'),
@@ -31,7 +32,7 @@ CODES = [('K15_3', 15, 3, 104, 'codes/K2_15_3/K15_3_9414860_M104.txt'),
          ('K31_10A', 31, 10, 192, 'codes/K2_31_10/K31_10_ADS_rep7xK25_7_M192.txt'),
          ('K30_9A', 30, 9, 256, 'codes/K2_30_9/K30_9_ADS_rep3xK28_8_M256.txt'),
          ('K32_10A', 32, 10, 256, 'codes/K2_32_10/K32_10_ADS_rep5xK28_8_M256.txt')]
-ADS_A = {'K26_5A': 14, 'K28_6A': 14, 'K24_8A': 21, 'K26_9A': 21, 'K28_10A': 21}
+ADS_A = {'K26_5A': 14, 'K26_5B': 15, 'K28_6A': 14, 'K24_8A': 21, 'K26_9A': 21, 'K28_10A': 21}
 LONG = {'K27_8A': ('K25_7NS', 25, 7, 1), 'K29_9A': ('K25_7NS', 25, 7, 2), 'K31_10A': ('K25_7NS', 25, 7, 3),
         'K30_9A': ('K28_8NS', 28, 8, 1), 'K32_10A': ('K28_8NS', 28, 8, 2)}
 def normal_max(code, n, i):  # max over x < 2^n of d(x, C^0) + d(x, C^1), C^b = words with coordinate i = b
@@ -89,7 +90,7 @@ for name, n, R, M, path in CODES:
               f"red_del base max={rd} red_r base > {rr}: {nb > rr} direct={direct} {'PASS' if good else 'FAIL'}")
         allgood &= good
         continue
-    elif name.endswith('A'):
+    elif name in ADS_A or name.endswith('A'):
         lean = lean_list(name, ADS_A[name]); cov = covered_np
     else:
         lean = [int(x) for x in re.search(r':= \[(.*?)\]', open(f'lean/{name}.lean').read(), re.S).group(1).replace('\n', ' ').split(',')]
