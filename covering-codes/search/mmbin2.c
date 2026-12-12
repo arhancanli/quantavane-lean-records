@@ -123,6 +123,7 @@ int main(int argc, char **argv) {
     n = atoi(argv[1]); R = atoi(argv[2]); r = atoi(argv[3]); s = atoi(argv[4]);
     double secs = atof(argv[5]); rs ^= strtoull(argv[6], 0, 10) * 0xD1B54A32D192ED03ULL; for (int i = 0; i < 20; i++) rnd();
     const char *prefix = argv[7]; uint64_t stopsize = 0; int RMAX = argc > 8 ? atoi(argv[8]) : r + 3; if (RMAX < r) RMAX = r;
+    if (RMAX > n) RMAX = n; /* fix 12 Dec 2026: n columns have rank <= n, so a lift to r > n never ends (it hung with RMAX 16 at n = 15) */
     double STALL = getenv("STALL") ? atof(getenv("STALL")) : 60;
     int PARTMAX = getenv("PARTMAX") ? atoi(getenv("PARTMAX")) : 0;
     if (n > 34 || r > 26 || r > n || R < 1 || RMAX > 26) { fprintf(stderr, "bad parameters\n"); return 2; }

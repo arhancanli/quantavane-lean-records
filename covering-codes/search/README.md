@@ -38,11 +38,19 @@ check_cover.py (last line = the published code A):
 (Correction 12 Dec: the first two versions of check_cover.py used an in-place relaxation that was wrong in uint8
 (radius 1, then 120); it is now a plain breadth-first dilation over all 2^n words.)
 wtabu from a random 54-word start (seed 1, 30 s) reached 47, not 44: the start of the original K(11,2) 44 run was not
-recorded, so this case is NOT reproduced yet. ads_search.py: result to be added after the run (it was still running when this
-README was written).
+recorded, so this case is NOT reproduced yet. ads_search.py, re-run 12 Dec 2026 11:51 +0400 (python 3 with numpy, 21 s, 1.12 GB peak): RESULT ADS PASS (21 cells =
+EXPECTED_ADS.txt): the cells below Keri's value reached by the pool codes and their amalgamated direct sums are exactly
+the 21 cells of the paper.
+
+Correction 12 Dec 2026 (mmbin2.c): with RMAX larger than n, a full-rank solution (r = n) was lifted to r = n + 1,
+and the loop that draws a rank-(n+1) matrix from n columns never ends. The third K(15,3) line of reproduce.sh
+(RMAX 16 at n = 15) hit this after reaching 104 words and hung, so reproduce.sh never reached its ADS step. mmbin2.c
+now caps RMAX at n. Re-run of that line with the fixed program (11:52-11:56 +0400): lifts 13 -> 14 -> 15, 104 words at
+126 s, stops at 240 s; check_cover.py: PASS n 15 M 104 distinct 104 radius 3 claimed 3. No published code is affected
+(every code is checked by its own Lean proof and by check_cover.py).
 
 SHA-256 (first 16 hex): 
-0a04201d50bd64e6  mmbin2.c
+0e2788fda6e64938  mmbin2.c
 842b33d0c73f6fa3  wtabu.c
 813ef25bf20f4dda  ads_search.py
 c5257eac71cd0f7a  check_cover.py
