@@ -43,9 +43,10 @@ was checked separately by two programs (a full subset-sum computation over C_6^1
   whole C6Main chain is run on the changed sequence, and the file claims the changed 66-term family is zero-sum
   free. That is false: the file also states, and must accept, `witness_V` (V' 0 + V' 3 = 0) and `witness_66` (the
   images of V' 0 and V' 3 in the 66-term family sum to 0 in C_6^13). The claim must fail at the decision step that
-  finds the zero sum, `V'_check`. Status 12 December 2026: our first run stopped at
-  its 570 s time limit while still loading Mathlib from disk (1.8 s of CPU time, no line of the file elaborated);
-  it is being re-run with a longer limit and its RESULT line will be added to `RESULTS_20261212.log`.
+  finds the zero sum, `V'_check`. Status 12 December 2026: FAILS as it should. RESULT 20:45:09 +04: rc = 1. The first error is at line 27,
+  `V'_check` (the kernel rejects `decide` because the check finds the zero sum); `d_red` then depends on `sorryAx`.
+  A second, unrelated error at line 75 is a code-generation message (a definition that needs `noncomputable`), not a
+  proof step. `witness_V` and `witness_66` are accepted. RESULT line in `RESULTS_20261212.log`.
 - `C6Main_red.lean` (weak): claims the glued index type has 67 elements; fails (rc = 1).
 
 ## Build
