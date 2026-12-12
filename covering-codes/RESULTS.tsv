@@ -1,0 +1,17 @@
+file	sha256	RESULT line of our run (12 Dec 2026, run log verbatim)
+lean/CovCode.lean	0d5d0427b928c5d50b41a03bc4a29da176e4143c16d288f4aca6ebb76f1b93ce	RESULT CovCode.lean rc=0 errors=0 sec=1 peakMB=430 
+lean/K17_3.lean	ae7356acac71a5c1c09a5a220475e910412aa78564cadd99eef5b474992f3d1f	RESULT K17_3.lean rc=0 errors=0 sec=4 peakMB=1595 axioms: [propext, Classical.choice, Quot.sound] does not depend on any axioms 
+lean/K17_3_RED_del.lean	36a4b1c6947be0a9b6fdafd63ba71020ee4e81156653bb663a4a0f418cc5c6cb	RESULT K17_3_RED_del.lean rc=1 errors=1 sec=0 peakMB=413 
+lean/K17_3_RED_r.lean	4683f505f0ae7981680776a28c5ec41595dfacb7f37e8fa3cd4fe4cb50ea5907	RESULT K17_3_RED_r.lean rc=1 errors=1 sec=1 peakMB=412 
+lean/K18_4.lean	8a104dc4400de80e86a673f498cb90ce7992c92aeda7aaeb39fa903bfdad3ac1	RESULT K18_4.lean rc=0 errors=0 sec=1 peakMB=726 axioms: [propext, Classical.choice, Quot.sound] does not depend on any axioms 
+lean/K18_4_RED_del.lean	ad04409e65d8b315d3636e0b5d3a2adb2ec33ccb9a76e6d6afa2ddd4a15ca63c	RESULT K18_4_RED_del.lean rc=1 errors=1 sec=0 peakMB=417 
+lean/K18_4_RED_r.lean	5f1f7020c85d321cbd8f4a6b062bce697c5e092123f417b0940df6b11c588bef	RESULT K18_4_RED_r.lean rc=1 errors=1 sec=1 peakMB=414 
+lean/K20_6.lean	df0618f7544d7e7fbe0e4db49b736e141e6c4923a51fac66734ca970867da75b	RESULT K20_6.lean rc=0 errors=0 sec=0 peakMB=533 axioms: [propext, Classical.choice, Quot.sound] does not depend on any axioms 
+lean/K20_6_RED_del.lean	53a284adc0be199cbd25e4e13fd2127eda802b186849b7286a7aa832de733386	RESULT K20_6_RED_del.lean rc=1 errors=1 sec=0 peakMB=503 
+lean/K20_6_RED_r.lean	a46c86d3f4aaa1b8c03d45fff6a5087186b4aa8b29aa0fcf66aa21062d6407f4	RESULT K20_6_RED_r.lean rc=1 errors=1 sec=1 peakMB=487 
+lean/K21_4.lean	15e41d4fd5fd50b3a8fc44d03be2a01d43f846a01279dea2cab2c8247a9d99d3	RESULT K21_4.lean rc=0 errors=0 sec=27 peakMB=7687 axioms: [propext, Classical.choice, Quot.sound] does not depend on any axioms 
+lean/K21_4_RED_del.lean	55d4cb3cadf087d7f95c2443cc9a5e86fc346c4c84d19ffd8992e51ebe09e40a	RESULT K21_4_RED_del.lean rc=1 errors=1 sec=0 peakMB=857 
+lean/K21_4_RED_r.lean	7b43f9d93c5ffee463290cba348121e1e3a20d7e2f04e1b46495d58fd2eeb50b	RESULT K21_4_RED_r.lean rc=1 errors=1 sec=1 peakMB=823 
+lean/K22_7.lean	67181d70b0bae6893fc700652c938c93753501d53eb24d054ddf4ba46ce8db68	RESULT K22_7.lean rc=0 errors=0 sec=1 peakMB=975 axioms: [propext, Classical.choice, Quot.sound] does not depend on any axioms 
+lean/K22_7_RED_del.lean	4ccca34e3e971e3d3212af923f636a66fca34f444a7fb0ba2dba69c1b629577f	RESULT K22_7_RED_del.lean rc=1 errors=1 sec=0 peakMB=940 
+lean/K22_7_RED_r.lean	19ff47ab4b17b3d21982ce4107bc5d2e828cdcc32c806fdb8d58a1a5289ce5fe	RESULT K22_7_RED_r.lean rc=1 errors=1 sec=0 peakMB=876 

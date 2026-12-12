@@ -1,6 +1,6 @@
 # Lean-checked records (Quantavane)
 
-Arhan Canli (Quantavane). Licence CC BY 4.0. Three parts.
+Arhan Canli (Quantavane). Licence CC BY 4.0. Four parts.
 
 ## 1. Covering designs checked in Lean 4 (`covering/`)
 
@@ -69,6 +69,50 @@ certified by two programs for s <= 48. This folder checks one block of it in Lea
   of the range certificate. `gen_certB_lean.py` (Python 3, standard library) reads only its S and Q1/Q2 lines,
   recomputes the Pratt trees and splits itself, and regenerates both Lean files byte for byte.
 - Re-check: `theorem-k-range/check.sh /path/to/a/Mathlib-v4.35.0-project` (about 30 minutes and a few GB of memory).
+
+## 4. Binary covering codes checked in Lean 4 (`covering-codes/`)
+
+Five binary codes, each with fewer words than the upper bound in Kéri's Tables for Bounds on Covering Codes
+(binary table, revised 2011); K(n,R) is the least size of a binary code of length n with covering radius R:
+
+| file | n | R | words | Kéri's table |
+|---|---|---|---|---|
+| K17_3 | 17 | 3 | 316 | 187 <= K(17,3) <= 320 |
+| K18_4 | 18 | 4 | 160 | K(18,4) <= 192 |
+| K20_6 | 20 | 6 | 54 | K(20,6) <= 64 |
+| K21_4 | 21 | 4 | 768 | K(21,4) <= 896 |
+| K22_7 | 22 | 7 | 48 | K(22,7) <= 64 |
+
+Each `lean/<name>.lean` proves `<name>_card` (the list has that many distinct words, all < 2^n) and
+`<name>_covering` (every y < 2^n is within distance R of a word of the list). For K(17,3):
+
+`covering-codes/codes/K2_17_3/K2_17_3_c1_M316.txt` lists 316 binary words of length 17 (one per line, character j
+= coordinate j). `covering-codes/lean/K17_3.lean` holds the same 316 words as numbers (bit j = coordinate j) and
+proves
+
+    theorem K17_3_card : K17_3.length = 316 ∧ K17_3.Nodup ∧ K17_3.all (· < 2 ^ 17) = true
+    theorem K17_3_covering : ∀ y, y < 2 ^ 17 → ∃ c, c ∈ K17_3 ∧ dst y c 17 ≤ 3
+
+where `dst y c 17` is the number of the 17 coordinates where y and c differ (Hamming distance), defined in
+`covering-codes/lean/CovCode.lean`. That is: these 316 distinct words of length 17 have covering radius at most 3.
+`CovCode.lean` contains the checker (a bitset computation: start from the codewords and apply three rounds of
+"flip one coordinate") and the theorem `cover_of_check`, proved in Lean, that the checker returning true implies
+the covering statement; it also has sanity theorems (repetition code, Hamming [7,4] code with and without a word).
+
+- Core Lean 4 v4.35.0 only (no Mathlib); `decide +kernel`, no `native_decide`, no `sorry`; axioms printed:
+  [propext, Classical.choice, Quot.sound]. Build: 4 s, 1.6 GB.
+- Red controls, both refused by the kernel: `K17_3_RED_del.lean` (one word deleted, radius 3) and `K17_3_RED_r.lean`
+  (all 316 words, radius 2); the same two red controls for each of the other four codes, all refused.
+- `covering-codes/RESULTS.tsv`: sha256 of each Lean file and the RESULT line of our run, verbatim.
+- A second, independent check in plain Python: `cd covering-codes && python3 check_words.py` (marks the radius-3
+  ball of every word, for all five codes; also confirms each word file equals its Lean list and that both red controls
+  are refused).
+- What is NOT in Lean: the comparison with the literature. For K(17,3): Kéri's Tables for Bounds on Covering Codes (binary
+  table, revised 2011) give 187 <= K(17,3) <= 320; this code gives K(17,3) <= 316. The code was found by the matrix
+  method: C = {x : Hx in S} for a 15 x 17 binary matrix H of rank 15 and a set S of 79 syndromes (79 cosets of a
+  [17,2] code).
+- Re-check: `covering-codes/check.sh ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean` (about a minute; K21_4 needs about 8 GB of memory, the
+  others under 2 GB).
 
 ## Cite
 
