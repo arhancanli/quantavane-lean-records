@@ -120,3 +120,6 @@ lean/K16_3C_RED_r.lean	b26f1ef48e66a689aa213313714ef8c849a1e1ff2d598f54116c862c3
 lean/K16_3D.lean	1ac8b58ca209ab725fb69adbfa859cc2ac8122d66926a454a5c8e611e91ebf8b	RESULT K16_3D.lean rc=0 errors=0 sec=2 peakMB=801  axioms: [propext, Classical.choice, Quot.sound] does not depend on any axioms
 lean/K16_3D_RED_del.lean	2bf4b4553cad134cf2f10f9d4b2d3654f69efe3411e27776b1d0b485a97fbdad	RESULT K16_3D_RED_del.lean rc=1 errors=1 sec=0 peakMB=400
 lean/K16_3D_RED_r.lean	a2b14adcdb2102fb19c67c57d2875e31a0a3789e384618ff2d09bd29ea59ce5c	RESULT K16_3D_RED_r.lean rc=1 errors=1 sec=1 peakMB=400
+lean/K16_3E.lean	04639070723c9a5c54fde5b8b113cb8e80512ecbba089427cc0932122a82fc3d	RESULT K16_3E.lean rc=0 errors=0 sec=2 peakMB=789  axioms: [propext, Classical.choice, Quot.sound] does not depend on any axioms
+lean/K16_3E_RED_del.lean	49973e33a2377c62cd7bff2587519bea8fc55ea9b60fbbd2a4e4e7129c83a9ed	RESULT K16_3E_RED_del.lean rc=1 errors=1 sec=1 peakMB=400
+lean/K16_3E_RED_r.lean	5aa8b6769a4a2ea7f6193a901ba4b6ddcd70c50d4a4510c8a4de63f3c54020b4	RESULT K16_3E_RED_r.lean rc=1 errors=1 sec=1 peakMB=400

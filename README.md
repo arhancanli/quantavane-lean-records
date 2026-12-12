@@ -87,7 +87,8 @@ Nineteen binary codes, each with fewer words than the upper bound in Kéri's Tab
 | K22_4S | 22 | 4 | 1408 | 553 <= K(22,4) <= 1536 |
 | K26_5A | 26 | 5 | 4056 | 981 <= K(26,5) <= 4096 |
 | K28_6A | 28 | 6 | 3328 | 663 <= K(28,6) <= 3584 |
-| K16_3D | 16 | 3 | 183 | 115 <= K(16,3) <= 192 |
+| K16_3E | 16 | 3 | 180 | 115 <= K(16,3) <= 192 |
+| K16_3D | 16 | 3 | 183 (superseded by K16_3E) | 115 <= K(16,3) <= 192 |
 | K16_3C | 16 | 3 | 184 (superseded by K16_3D) | 115 <= K(16,3) <= 192 |
 | K16_3B | 16 | 3 | 187 (superseded by K16_3C) | 115 <= K(16,3) <= 192 |
 | K16_3 | 16 | 3 | 190 (superseded by K16_3B) | 115 <= K(16,3) <= 192 |
@@ -157,6 +158,9 @@ the covering statement; it also has sanity theorems (repetition code, Hamming [7
   (16 x 16 matrix, 186 then fewer syndromes).
 - K16_3D (183 words, `codes/K2_16_3/K16_3V_929578921_M183.txt`) supersedes K16_3C: the same direct check, with
   distinctness in `K16_3D_card`; red controls refused. Found by the same search started from K16_3B.
+- K16_3E (180 words, `codes/K2_16_3/K16_3X_1030084787_M180.txt`) supersedes K16_3D: the same direct check, with
+  distinctness in `K16_3E_card`; red controls (one word deleted, radius 2) refused. Found by the same weighted tabu
+  search started from K16_3D (16 x 16 matrix; 182, 181, then 180 syndromes in 44 s).
 - Normality of long codes in pieces (`lean/CovNSplit.lean`, proved once): for a fixed value v of the last k
   coordinates, `nck m k R i v l` checks on 2^m-bit sets that every word with those last coordinates has
   d(x, C^0) + d(x, C^1) <= 2R+1 (C^b = codewords with coordinate i equal to b), and `normal_of_chunks` joins the 2^k
