@@ -1,0 +1,34 @@
+import K25_7NS_D
+open CovCode
+theorem K25_7NS_ch0 : nck 17 8 7 0 0 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch1 : nck 17 8 7 0 1 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch2 : nck 17 8 7 0 2 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch3 : nck 17 8 7 0 3 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch4 : nck 17 8 7 0 4 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch5 : nck 17 8 7 0 5 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch6 : nck 17 8 7 0 6 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch7 : nck 17 8 7 0 7 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch8 : nck 17 8 7 0 8 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch9 : nck 17 8 7 0 9 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch10 : nck 17 8 7 0 10 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch11 : nck 17 8 7 0 11 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch12 : nck 17 8 7 0 12 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch13 : nck 17 8 7 0 13 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch14 : nck 17 8 7 0 14 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch15 : nck 17 8 7 0 15 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch16 : nck 17 8 7 0 16 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch17 : nck 17 8 7 0 17 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch18 : nck 17 8 7 0 18 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch19 : nck 17 8 7 0 19 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch20 : nck 17 8 7 0 20 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch21 : nck 17 8 7 0 21 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch22 : nck 17 8 7 0 22 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch23 : nck 17 8 7 0 23 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch24 : nck 17 8 7 0 24 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch25 : nck 17 8 7 0 25 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch26 : nck 17 8 7 0 26 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch27 : nck 17 8 7 0 27 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch28 : nck 17 8 7 0 28 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch29 : nck 17 8 7 0 29 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch30 : nck 17 8 7 0 30 K25_7NS_C1 = true := by decide +kernel
+theorem K25_7NS_ch31 : nck 17 8 7 0 31 K25_7NS_C1 = true := by decide +kernel

@@ -72,7 +72,7 @@ certified by two programs for s <= 48. This folder checks one block of it in Lea
 
 ## 4. Binary covering codes checked in Lean 4 (`covering-codes/`)
 
-Ten binary codes, each with fewer words than the upper bound in Kéri's Tables for Bounds on Covering Codes
+Nineteen binary codes, each with fewer words than the upper bound in Kéri's Tables for Bounds on Covering Codes
 (binary table old.sztaki.hu/~keri/codes/2_tables.pdf, file dated 15 October 2009; the site was last updated in 2011); K(n,R) is the least size of a binary code of length n with covering radius R:
 
 | file | n | R | words | Kéri's table |
@@ -87,6 +87,15 @@ Ten binary codes, each with fewer words than the upper bound in Kéri's Tables f
 | K22_4S | 22 | 4 | 1408 | 553 <= K(22,4) <= 1536 |
 | K26_5A | 26 | 5 | 4056 | 981 <= K(26,5) <= 4096 |
 | K28_6A | 28 | 6 | 3328 | 663 <= K(28,6) <= 3584 |
+| K16_3 | 16 | 3 | 190 | 115 <= K(16,3) <= 192 |
+| K24_8A | 24 | 8 | 48 | 18 <= K(24,8) <= 64 |
+| K26_9A | 26 | 9 | 48 | 16 <= K(26,9) <= 56 |
+| K28_10A | 28 | 10 | 48 | 15 <= K(28,10) <= 56 |
+| K27_8A | 27 | 8 | 192 | 50 <= K(27,8) <= 224 |
+| K29_9A | 29 | 9 | 192 | 43 <= K(29,9) <= 224 |
+| K31_10A | 31 | 10 | 192 | 37 <= K(31,10) <= 224 |
+| K30_9A | 30 | 9 | 256 | 61 <= K(30,9) <= 384 |
+| K32_10A | 32 | 10 | 256 | 53 <= K(32,10) <= 384 |
 
 Each `lean/<name>.lean` proves `<name>_card` (the list has that many distinct words, all < 2^n) and
 `<name>_covering` (every y < 2^n is within distance R of a word of the list). For K(17,3):
@@ -110,7 +119,8 @@ the covering statement; it also has sanity theorems (repetition code, Hamming [7
   (all 316 words, radius 2); the same two red controls for each of the other four codes, all refused.
 - `covering-codes/RESULTS.tsv`: sha256 of each Lean file and the RESULT line of our run, verbatim.
 - A second, independent check in plain Python: `cd covering-codes && python3 check_words.py` (marks the radius-R
-  ball of every word, for all ten codes, numpy dilation for n = 26 and 28; also confirms each word file equals its Lean list and that both red controls
+  ball of every word, for the first fifteen codes, numpy dilation for n = 24 to 28; for K29_9A, K31_10A, K30_9A and
+  K32_10A it checks the base code's normality over all 2^25 or 2^28 words and that the word file is the ADS list; also confirms each word file equals its Lean list and that both red controls
   are refused).
 - What is NOT in Lean: the comparison with the literature. For K(17,3): Kéri's Tables for Bounds on Covering Codes (binary
   table) give 187 <= K(17,3) <= 320; this code gives K(17,3) <= 316. The code was found by the matrix
@@ -133,8 +143,25 @@ the covering statement; it also has sanity theorems (repetition code, Hamming [7
   < 2^n. Distinctness of the words is checked by `check_words.py`, not in Lean. A list of that length that covers
   already gives K(n,R) <= length, so the bound does not need it. The red controls are C1 with one word deleted and
   C2 with radius R2-1: the kernel refuses both normality claims.
-- Re-check: `covering-codes/check.sh ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean` (about a minute; K21_4 needs about 8 GB of memory, the
-  others under 2 GB).
+- K16_3 (190 words, `codes/K2_16_3/K16_3L_230877172_M190.txt`; table upper bound 192 from Hämäläinen, Honkala,
+  Litsyn and Östergård, 1995) is checked directly like K17_3, with distinctness in `K16_3_card`. Found by the matrix
+  method (lifting from a 12 x 16 to a 16 x 16 matrix).
+- Normality of long codes in pieces (`lean/CovNSplit.lean`, proved once): for a fixed value v of the last k
+  coordinates, `nck m k R i v l` checks on 2^m-bit sets that every word with those last coordinates has
+  d(x, C^0) + d(x, C^1) <= 2R+1 (C^b = codewords with coordinate i equal to b), and `normal_of_chunks` joins the 2^k
+  chunk theorems into the `Normal` hypothesis of `ads_cover`. `lean/K22_7NS.lean` proves our K(22,7) 48 code
+  (`codes/K2_22_7`) normal at its last coordinate with radius 7 (32 chunks, m = 17); `lean/K25_7NS.lean` proves our
+  K(25,7) 192 code (`codes/K2_25_7`) and `lean/K28_8NS.lean` our K(28,8) 256 code (`codes/K2_28_8`) normal at their
+  first coordinate with radius 7 and 8 (256 and 2048 chunks, m = 17; files `_c0` ... hold the chunk theorems). Red
+  controls: the code with one word deleted and the code at radius R-1 each fail on a named chunk.
+- K24_8A, K26_9A, K28_10A: `ads_cover` of the K(22,7) 48 code (normal at its last coordinate) with the repetition code of
+  length 3, 5, 7. K27_8A, K29_9A, K31_10A: the repetition code of length 3, 5, 7 (normal at its last coordinate) with
+  the K(25,7) 192 code (normal at its first); K30_9A, K32_10A: lengths 3 and 5 with the K(28,8) 256 code. These cells
+  are consequences of the three base codes (the same construction that gives many of the table's own entries). Each
+  `<name>_card` states the list length and that every word is < 2^n; `check_words.py` checks distinctness and that
+  each word file equals the Lean list. Red controls: the repetition code at radius one less.
+- Re-check: `covering-codes/check.sh ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean` (about 12 minutes, most of it the 16 K28_8NS chunk files of about 35 s each; K21_4 needs about 8 GB of
+  memory, the others under 1 GB).
 
 ## Cite
 
