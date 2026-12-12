@@ -23,7 +23,7 @@ def one(f):
     return {'f': f, 'rc': rc, 'errors': out.count('error'), 'axioms': ax.group(1) if ax else ('none' if 'does not depend on any axioms' in out else None),
             'peakMB': int(m.group(1)) // 2**20 if m else None, 'sec': round(time.time() - s, 1)}
 n = 0
-with open(log, 'a') as fo, ThreadPoolExecutor(2) as ex:
+with open(log, 'a') as fo, ThreadPoolExecutor(int(os.environ.get('QV_WORKERS', '2'))) as ex:
     for r in ex.map(one, todo):
         if r is None: continue
         fo.write(json.dumps(r) + '\n'); fo.flush(); n += 1
