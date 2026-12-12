@@ -51,22 +51,34 @@ non-cube: c16 = w in GF(16) and b in GF(64). Then:
   GF(4096)) is a CPHF(3; 546, 16, 3). Pairwise independence of all 37,128 point pairs is one kernel `decide` of a
   list checker (`pairsB`), proved sound in `TKGF.pairsB_sound`.
 - `TKGF.cphf_q16_of_reps`, `TKGF.cphf_q64_of_reps`: the same for q = 16 and q = 64 from any listing of the points
-  (q = 64 has 4,161 points and 8.7 million pairs; that listing is not decided here).
+  (q = 64 has 4,161 points and 8.7 million pairs).
+- `TKGF64C.cphf_q64` (`TKGF64C.lean`, added 12 Dec 2026 15:5x +0400): the explicit 3 x 8,322 array over GF(64) is a
+  CPHF(3; 8322, 64, 3). The 4,161 points of PG(2,64) are given by a formula in normal form over GF(64) inside
+  GF(2^18) = GF(64)[b]/(b^3 - b): index i < 4096 gives (1, e(i/64), e(i%64)), 4096 <= i < 4160 gives (0, 1, e(i-4096)),
+  i = 4160 gives (0, 0, 1), with e : 0..63 -> GF(64) read from base-4 digits. Pairwise independence is PROVED for any
+  field (lemmas `L11`-`L23`: two distinct normal-form vectors are independent) plus injectivity of e (one `decide`
+  over 64 x 64), so the 8.7 million pairs are never enumerated. The 4,161 inverses are an explicit list of naturals
+  (base-4 digits of the GF(2^18) element), checked in one linear kernel pass (`invOK`, proved sound in `invOK_sound`).
 
 Reds (all must fail): `red/TKGFRedCube.lean` uses c16 = 1, a cube (3 errors, at the non-cube `decide`);
 `red/TKGFRedRep.lean` repeats a point of PG(2,4) (1 error, at the pair check); `red/TKGF16CRedRep.lean` repeats a
-point of PG(2,16) (1 error, at `pairs16`).
+point of PG(2,16) (1 error, at `pairs16`); `red/TKGF64CRedInv.lean` alters inverse entry 3000 (1 error, at `hinvOK`);
+`red/TKGF64CRedDup.lean` sends base-4 digit 3 to w, so e is not injective (2 errors, at `e64_inj` and `hinvOK`).
 
     RESULT TKGF rc=0 errors=0  theoremK_q16, field_q16, theoremK_q64, field_q64, cphf_of_reps, cphf_q4:
            each depends on axioms: [propext, Classical.choice, Quot.sound]   (about 7 s, 0.5 GB)
     RESULT TKGF16C rc=0 errors=0 'TKGF16C.cphf_q16' depends on axioms: [propext, Classical.choice, Quot.sound]
            (39 s, peak 4.8 GB)
     RESULT TKGFRedCube rc=1 errors=3   RESULT TKGFRedRep rc=1 errors=1   RESULT TKGF16CRedRep rc=1 errors=1
+    RESULT TKGF64C rc=0 errors=0 peakMB=4731 sec=60 'TKGF64C.cphf_q64' depends on axioms: [propext, Classical.choice, Quot.sound]
+    RESULT TKGF64CRedInv rc=1 errors=1   RESULT TKGF64CRedDup rc=1 errors=2      (log RESULTS_20261212c.log, 15:54-15:57)
 
 Built on 12 Dec 2026, 15:38-15:40 +0400 from this folder with `check.sh` (log `RESULTS_20261212b.log`). The point
-lists come from `fields/gen_reps.py` and `fields/gen_q16.py`, an independent Python model of the same fields that
+lists come from `fields/gen_reps.py` `fields/gen_q16.py` and `fields/gen_q64.py` (which also checks 20,000 random column triples of the
+q = 64 array: 0 bad), an independent Python model of the same fields that
 also checks the inverses, the non-cubes and pairwise independence before the Lean files are written (regenerating
 gives byte-identical files).
 
 What is still open: the general fact "GF(4^s) exists and has a non-cube" for every s needs Mathlib (GaloisField,
-cyclic unit group) and is not formalized here; the explicit q = 64 array (8,322 columns) is not decided.
+cyclic unit group) and is not formalized here; the Theorem K arrays for q = 256 and beyond are covered by
+`cphf_of_reps` only once a field instance for GF(256) is built (the normal-form route above makes the pair check free).

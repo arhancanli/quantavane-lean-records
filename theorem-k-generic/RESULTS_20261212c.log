@@ -1,0 +1,5 @@
+START Sat Dec 12 15:54:18 +04 2026
+RESULT TKGF64C rc=0 errors=0 peakMB=4731 sec=60 'TKGF64C.cphf_q64' depends on axioms: [propext, Classical.choice, Quot.sound] 
+RESULT TKGF64CRedInv rc=1 errors=1 peakMB=3533 sec=104 'TKGF64C.cphf_q64' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] 
+RESULT TKGF64CRedDup rc=1 errors=2 peakMB=566 sec=3 'TKGF64C.cphf_q64' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] 
+END Sat Dec 12 15:57:05 +04 2026
