@@ -1,0 +1,36 @@
+import QVAvoid
+
+set_option autoImplicit false
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+
+namespace QVStrip.AV.A207436_RED
+open QVOEIS QVStrip
+
+/-! OEIS A207436. Name: Number of n X 2 0..1 arrays avoiding 0 0 1 and 0 1 0 horizontally and 0 0 1 and 1 0 0 vertically. Offset 1. Data terms listed: 27 (the 26 from n = 2 on are checked here).
+
+`a n` below is DEFINED as the number of n X 2 (n rows, 2 columns) binary arrays obeying the rule of the name
+(`Avoid3.cntA`, a Fintype.card of a subtype of arrays; a pattern (x, y, z) is the word x y z read left to right
+horizontally, top to bottom vertically). The general lemma `Avoid3.avoid_sound` (proved once) turns the kernel
+check `chk` of the explicit transfer-matrix certificate into theorems about `a` itself, for n >= 2. -/
+
+/-- the number of n X 2 (n rows, 2 columns) 0..1 arrays avoiding 0 0 1 and 0 1 0 horizontally and 0 0 1 and 1 0 0 vertically -/
+noncomputable abbrev a (n : ℕ) : ℕ := Avoid3.cntA [(0, 0, 1), (0, 1, 0)] [(0, 0, 1), (1, 0, 0)] 2 n
+
+def C : Cert where
+  M := mkM (2 ^ 2) (Avoid3.Qa [(0, 0, 1), (0, 1, 0)] 2) (Avoid3.Pa [(0, 0, 1), (1, 0, 0)] 2)
+  v := v0 (2 ^ 2) (Avoid3.Qa [(0, 0, 1), (0, 1, 0)] 2)
+  u := uL (2 ^ 2)
+  n0 := 2
+  early := [1, 4]
+  e := 0
+  ann := [-1, 2, 4, -6, -2, 4]
+
+def claims : List Claim := [⟨[1, -4, 2, 6, -4, -2, 1], 8⟩]
+def data : List Int := [17, 36, 81, 196, 484, 1225, 3136, 8100, 21025, 54756, 142884, 373321, 976144, 2553604, 6682225, 17489124, 45778756, 119836809, 313714944, 821280964, 2150084161, 5628900676, 14736503236, 38580423561, 101004467344, 264432492900]
+
+/-- the kernel check (RED: data[0] + 1, this must FAIL) -/
+theorem chk : C.check 30 claims 2 data = true := by decide +kernel
+
+
+end QVStrip.AV.A207436_RED

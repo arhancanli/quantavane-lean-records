@@ -1,0 +1,19 @@
+# RESULT lines copied verbatim from the build logs (D3, 12 Dec 2026, Lean v4.35.0)
+## run_hc_s52.log
+RESULT QVStrip rc=0 errors=0 sorry=0 secs=7 peakMB=1550 axioms=none
+RESULT A185459 rc=0 errors=0 sorry=0 secs=3 peakMB=1621 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A185459_RED rc=1 errors=1 sorry=0 secs=4 peakMB=1544 axioms=none
+RESULT A185460 rc=0 errors=0 sorry=0 secs=37 peakMB=2333 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A185460_RED rc=1 errors=1 sorry=0 secs=39 peakMB=2596 axioms=none
+RESULT A185761 rc=0 errors=0 sorry=0 secs=4 peakMB=1545 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A185761_RED rc=1 errors=1 sorry=0 secs=8 peakMB=1496 axioms=none
+RESULT A185762 rc=0 errors=0 sorry=0 secs=29 peakMB=2890 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A185762_RED rc=1 errors=1 sorry=0 secs=16 peakMB=1983 axioms=none
+## run_av_s53a.log
+RESULT QVAvoid rc=0 errors=0 sorry=0 secs=3 peakMB=1524 axioms=none
+RESULT A206780 rc=0 errors=0 sorry=0 secs=67 peakMB=2288 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A206780_RED rc=1 errors=1 sorry=0 secs=107 peakMB=1521 axioms=none
+RESULT A206872 rc=0 errors=0 sorry=0 secs=32 peakMB=1695 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A206872_RED rc=1 errors=1 sorry=0 secs=57 peakMB=2339 axioms=none
+RESULT A207436 rc=0 errors=0 sorry=0 secs=4 peakMB=1628 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A207436_RED rc=1 errors=1 sorry=0 secs=4 peakMB=1549 axioms=none
