@@ -72,12 +72,14 @@ certified by two programs for s <= 48. This folder checks one block of it in Lea
 
 ## 4. Binary covering codes checked in Lean 4 (`covering-codes/`)
 
-Five binary codes, each with fewer words than the upper bound in Kéri's Tables for Bounds on Covering Codes
-(binary table, revised 2011); K(n,R) is the least size of a binary code of length n with covering radius R:
+Seven binary codes, each with fewer words than the upper bound in Kéri's Tables for Bounds on Covering Codes
+(binary table old.sztaki.hu/~keri/codes/2_tables.pdf, file dated 15 October 2009; the site was last updated in 2011); K(n,R) is the least size of a binary code of length n with covering radius R:
 
 | file | n | R | words | Kéri's table |
 |---|---|---|---|---|
+| K15_3 | 15 | 3 | 104 | 70 <= K(15,3) <= 112 |
 | K17_3 | 17 | 3 | 316 | 187 <= K(17,3) <= 320 |
+| K17_4 | 17 | 4 | 104 | 52 <= K(17,4) <= 112 |
 | K18_4 | 18 | 4 | 160 | K(18,4) <= 192 |
 | K20_6 | 20 | 6 | 54 | K(20,6) <= 64 |
 | K21_4 | 21 | 4 | 768 | K(21,4) <= 896 |
@@ -104,13 +106,16 @@ the covering statement; it also has sanity theorems (repetition code, Hamming [7
 - Red controls, both refused by the kernel: `K17_3_RED_del.lean` (one word deleted, radius 3) and `K17_3_RED_r.lean`
   (all 316 words, radius 2); the same two red controls for each of the other four codes, all refused.
 - `covering-codes/RESULTS.tsv`: sha256 of each Lean file and the RESULT line of our run, verbatim.
-- A second, independent check in plain Python: `cd covering-codes && python3 check_words.py` (marks the radius-3
-  ball of every word, for all five codes; also confirms each word file equals its Lean list and that both red controls
+- A second, independent check in plain Python: `cd covering-codes && python3 check_words.py` (marks the radius-R
+  ball of every word, for all seven codes; also confirms each word file equals its Lean list and that both red controls
   are refused).
 - What is NOT in Lean: the comparison with the literature. For K(17,3): Kéri's Tables for Bounds on Covering Codes (binary
-  table, revised 2011) give 187 <= K(17,3) <= 320; this code gives K(17,3) <= 316. The code was found by the matrix
+  table) give 187 <= K(17,3) <= 320; this code gives K(17,3) <= 316. The code was found by the matrix
   method: C = {x : Hx in S} for a 15 x 17 binary matrix H of rank 15 and a set S of 79 syndromes (79 cosets of a
-  [17,2] code).
+  [17,2] code). For K(15,3) the table gives 70 <= K(15,3) <= 112 (upper bound from Honkala and Hämäläinen,
+  1988); this code gives K(15,3) <= 104: 26 cosets of a [15,2] code, found by the same method with a 13 x 15 matrix of
+  rank 13 and 26 syndromes. K(17,4) <= 104 (table 52 <= K(17,4) <= 112) is its amalgamated direct sum with the
+  repetition code {000, 111}; its covering radius is proved directly in Lean, not taken from the theory.
 - Re-check: `covering-codes/check.sh ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean` (about a minute; K21_4 needs about 8 GB of memory, the
   others under 2 GB).
 

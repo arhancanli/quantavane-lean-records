@@ -15,3 +15,9 @@ lean/K21_4_RED_r.lean	7b43f9d93c5ffee463290cba348121e1e3a20d7e2f04e1b46495d58fd2
 lean/K22_7.lean	67181d70b0bae6893fc700652c938c93753501d53eb24d054ddf4ba46ce8db68	RESULT K22_7.lean rc=0 errors=0 sec=1 peakMB=975 axioms: [propext, Classical.choice, Quot.sound] does not depend on any axioms 
 lean/K22_7_RED_del.lean	4ccca34e3e971e3d3212af923f636a66fca34f444a7fb0ba2dba69c1b629577f	RESULT K22_7_RED_del.lean rc=1 errors=1 sec=0 peakMB=940 
 lean/K22_7_RED_r.lean	19ff47ab4b17b3d21982ce4107bc5d2e828cdcc32c806fdb8d58a1a5289ce5fe	RESULT K22_7_RED_r.lean rc=1 errors=1 sec=0 peakMB=876 
+lean/K15_3.lean	42b7827226306f5171bacf73d7d211ceea54d3f404b867f1d6e497f64e374388	RESULT K15_3.lean rc=0 errors=0 sec=1 peakMB=526 axioms: [propext, Classical.choice, Quot.sound] does not depend on any axioms 
+lean/K15_3_RED_del.lean	ef673a5524f29c6ba5c92e3688e8111deda4cffa906fadaa14f7ebe5ceedb9a0	RESULT K15_3_RED_del.lean rc=1 errors=1 sec=0 peakMB=395 
+lean/K15_3_RED_r.lean	fb95be45f4d48df2c267e01b0dbe04abc426b632e2c409bc6a6f2d2896263908	RESULT K15_3_RED_r.lean rc=1 errors=1 sec=1 peakMB=395 
+lean/K17_4.lean	38d53d2839a9733e437718c56cbea4894d2414600b75df230cfc0ebdcd147c6f	RESULT K17_4.lean rc=0 errors=0 sec=0 peakMB=534 axioms: [propext, Classical.choice, Quot.sound] does not depend on any axioms 
+lean/K17_4_RED_del.lean	325651c6f6830d980844079e92aa37c1eabbb3cc40c5ec58fe070cf0e2c278e5	RESULT K17_4_RED_del.lean rc=1 errors=1 sec=1 peakMB=403 
+lean/K17_4_RED_r.lean	438f3546520288fc1095fe12894adb49f1c6bce749412a4547d4b758acd05d31	RESULT K17_4_RED_r.lean rc=1 errors=1 sec=0 peakMB=401 

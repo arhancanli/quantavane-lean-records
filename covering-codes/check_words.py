@@ -4,7 +4,9 @@ file (one word per line, char j = coordinate j) has M distinct words of length n
 (bit j = coordinate j), and every one of the 2^n binary words is within Hamming distance R of a codeword.
 Red controls (must be refused): one word deleted, and radius R - 1."""
 import itertools, re, sys
-CODES = [('K17_3', 17, 3, 316, 'codes/K2_17_3/K2_17_3_c1_M316.txt'),
+CODES = [('K15_3', 15, 3, 104, 'codes/K2_15_3/K15_3_9414860_M104.txt'),
+         ('K17_3', 17, 3, 316, 'codes/K2_17_3/K2_17_3_c1_M316.txt'),
+         ('K17_4', 17, 4, 104, 'codes/K2_17_4/K17_4_ADS_K2_15_3_i0_M104.txt'),
          ('K18_4', 18, 4, 160, 'codes/K2_18_4/K2_18_4_772965322_M160.txt'),
          ('K20_6', 20, 6, 54, 'codes/K2_20_6/K2_20_6_811780754_M54.txt'),
          ('K21_4', 21, 4, 768, 'codes/K2_21_4/K21_4_2_M768.txt'),
