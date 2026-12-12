@@ -72,7 +72,7 @@ certified by two programs for s <= 48. This folder checks one block of it in Lea
 
 ## 4. Binary covering codes checked in Lean 4 (`covering-codes/`)
 
-Seven binary codes, each with fewer words than the upper bound in Kéri's Tables for Bounds on Covering Codes
+Ten binary codes, each with fewer words than the upper bound in Kéri's Tables for Bounds on Covering Codes
 (binary table old.sztaki.hu/~keri/codes/2_tables.pdf, file dated 15 October 2009; the site was last updated in 2011); K(n,R) is the least size of a binary code of length n with covering radius R:
 
 | file | n | R | words | Kéri's table |
@@ -84,6 +84,9 @@ Seven binary codes, each with fewer words than the upper bound in Kéri's Tables
 | K20_6 | 20 | 6 | 54 | K(20,6) <= 64 |
 | K21_4 | 21 | 4 | 768 | K(21,4) <= 896 |
 | K22_7 | 22 | 7 | 48 | K(22,7) <= 64 |
+| K22_4S | 22 | 4 | 1408 | 553 <= K(22,4) <= 1536 |
+| K26_5A | 26 | 5 | 4056 | 981 <= K(26,5) <= 4096 |
+| K28_6A | 28 | 6 | 3328 | 663 <= K(28,6) <= 3584 |
 
 Each `lean/<name>.lean` proves `<name>_card` (the list has that many distinct words, all < 2^n) and
 `<name>_covering` (every y < 2^n is within distance R of a word of the list). For K(17,3):
@@ -107,7 +110,7 @@ the covering statement; it also has sanity theorems (repetition code, Hamming [7
   (all 316 words, radius 2); the same two red controls for each of the other four codes, all refused.
 - `covering-codes/RESULTS.tsv`: sha256 of each Lean file and the RESULT line of our run, verbatim.
 - A second, independent check in plain Python: `cd covering-codes && python3 check_words.py` (marks the radius-R
-  ball of every word, for all seven codes; also confirms each word file equals its Lean list and that both red controls
+  ball of every word, for all ten codes, numpy dilation for n = 26 and 28; also confirms each word file equals its Lean list and that both red controls
   are refused).
 - What is NOT in Lean: the comparison with the literature. For K(17,3): Kéri's Tables for Bounds on Covering Codes (binary
   table) give 187 <= K(17,3) <= 320; this code gives K(17,3) <= 316. The code was found by the matrix
@@ -116,6 +119,20 @@ the covering statement; it also has sanity theorems (repetition code, Hamming [7
   1988); this code gives K(15,3) <= 104: 26 cosets of a [15,2] code, found by the same method with a 13 x 15 matrix of
   rank 13 and 26 syndromes. K(17,4) <= 104 (table 52 <= K(17,4) <= 112) is its amalgamated direct sum with the
   repetition code {000, 111}; its covering radius is proved directly in Lean, not taken from the theory.
+- K22_4S (1408 words, `codes/K2_22_4/K22_4_M1408.txt`) is proved in pieces with `lean/CovSplit.lean`: a word is split
+  into its first 17 and last 5 coordinates; each of the 32 values of the last 5 coordinates is one theorem
+  (`lean/K22_4S_c0.lean` to `K22_4S_c7.lean`, four values per file) and `lean/K22_4S_split.lean` joins them
+  (`cover_of_chunks`) into the statement for all 2^22 words; `K22_4S_card` also proves the 1408 words distinct.
+- K26_5A and K28_6A (lengths 26 and 28, too long for a direct bitset check) are proved through the amalgamated
+  direct sum, which `lean/CovADS.lean` proves once in Lean for all lengths and radii (`ads_cover`): if C1 (length
+  a+1) is normal at its last coordinate with radius R1 and C2 (length b+1) is normal at its first coordinate with
+  radius R2, then the words c1 % 2^a + 2^a * c2 over pairs with equal shared bit cover F_2^(a+b+1) with radius R1+R2.
+  Normality (every x has d(x, C^0) + d(x, C^1) <= 2R+1) is checked by `nchk`, proved sound in `normal_of_nchk`.
+  K26_5A: C1 = a second K(15,3) code with 104 words, C2 = a K(12,2) code with 78 words; K28_6A: the same C1 and a
+  K(14,3) code with 64 words. `<name>_card` states the length of the list (4056 and 3328) and that every word is
+  < 2^n. Distinctness of the words is checked by `check_words.py`, not in Lean. A list of that length that covers
+  already gives K(n,R) <= length, so the bound does not need it. The red controls are C1 with one word deleted and
+  C2 with radius R2-1: the kernel refuses both normality claims.
 - Re-check: `covering-codes/check.sh ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean` (about a minute; K21_4 needs about 8 GB of memory, the
   others under 2 GB).
 

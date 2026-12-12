@@ -21,3 +21,23 @@ lean/K15_3_RED_r.lean	fb95be45f4d48df2c267e01b0dbe04abc426b632e2c409bc6a6f2d2896
 lean/K17_4.lean	38d53d2839a9733e437718c56cbea4894d2414600b75df230cfc0ebdcd147c6f	RESULT K17_4.lean rc=0 errors=0 sec=0 peakMB=534 axioms: [propext, Classical.choice, Quot.sound] does not depend on any axioms 
 lean/K17_4_RED_del.lean	325651c6f6830d980844079e92aa37c1eabbb3cc40c5ec58fe070cf0e2c278e5	RESULT K17_4_RED_del.lean rc=1 errors=1 sec=1 peakMB=403 
 lean/K17_4_RED_r.lean	438f3546520288fc1095fe12894adb49f1c6bce749412a4547d4b758acd05d31	RESULT K17_4_RED_r.lean rc=1 errors=1 sec=0 peakMB=401 
+lean/CovSplit.lean	bcb538c79d4d852657456c4e0aa7644bed94ea449efe6475ff7f62291c3a11b7	RESULT CovSplit.lean rc=0 errors=0 sec=1 peakMB=417 
+lean/CovADS.lean	b498c27e4a725c8e0992e3cb78bb54a9c207dc1329cd6a83eba8d7ac74d089af	RESULT CovADS.lean rc=0 errors=0 sec=0 peakMB=429 axioms: [propext, Classical.choice, Quot.sound] axioms: [propext, Quot.sound] 
+lean/K26_5A.lean	5460929ce52c795bafacc27b59111683d1f089cb1fdce0b8ba618d02372efb45	RESULT K26_5A.lean rc=0 errors=0 sec=2 peakMB=587 axioms: [propext, Classical.choice, Quot.sound] axioms: [propext] 
+lean/K26_5A_RED_del.lean	fff75981acff90e0c1305061703eb2147932b7922024475aa8da2a34666cb5ff	RESULT K26_5A_RED_del.lean rc=1 errors=1 sec=1 peakMB=402 
+lean/K26_5A_RED_r.lean	01728363468cdfbba22faf2d214fdb43b79d92659eec985c2e05593178f70f05	RESULT K26_5A_RED_r.lean rc=1 errors=1 sec=0 peakMB=396 
+lean/K28_6A.lean	069b9ad345a43ce2faf9204172782b1d055297db461638df958a7c039f0342dd	RESULT K28_6A.lean rc=0 errors=0 sec=1 peakMB=565 axioms: [propext, Classical.choice, Quot.sound] axioms: [propext] 
+lean/K28_6A_RED_del.lean	9964e024ea2b16f6dbff25deb40c83458ad415ac4a61697806c70343598023ff	RESULT K28_6A_RED_del.lean rc=1 errors=1 sec=0 peakMB=401 
+lean/K28_6A_RED_r.lean	c884b9225c3bed478540531de45a931cb7cd3e41aeef2fdc80f6d983915e890d	RESULT K28_6A_RED_r.lean rc=1 errors=1 sec=0 peakMB=398 
+lean/K22_4S_data.lean	68d8e027aefb16a3b8c6221f2d44c35d7a2c8012a23a7efc4558cf483b9017db	RESULT K22_4S_data.lean rc=0 errors=0 sec=0 peakMB=456 axioms: [propext, Quot.sound]
+lean/K22_4S_c0.lean	e81e980e8f778afeb24ef72fa8677d16385e3acaf6f128dded9b61de900a5d89	RESULT K22_4S_c0.lean rc=0 errors=0 sec=3 peakMB=596
+lean/K22_4S_c1.lean	caa5778923e508bfc7d9fbe596d9c79eff91949fe569892e40395a5062279861	RESULT K22_4S_c1.lean rc=0 errors=0 sec=3 peakMB=568
+lean/K22_4S_c2.lean	1d97bc1c07c724a5059f381951910a57f60e82814ffb9475106dd35a09fe5719	RESULT K22_4S_c2.lean rc=0 errors=0 sec=3 peakMB=568
+lean/K22_4S_c3.lean	46d14a9729fcc06de83bbe04a83f16015bf55b9739fd7aa130af9b6b3b971755	RESULT K22_4S_c3.lean rc=0 errors=0 sec=3 peakMB=583
+lean/K22_4S_c4.lean	9278e8b77e05296a97070065ca48e9ae6cae285e9bdef883c7e1cb59a3f52548	RESULT K22_4S_c4.lean rc=0 errors=0 sec=2 peakMB=547
+lean/K22_4S_c5.lean	34aa5aead904e8707efee7ef6fae44203d6571777e6279a6517678f953310c04	RESULT K22_4S_c5.lean rc=0 errors=0 sec=4 peakMB=509
+lean/K22_4S_c6.lean	2f976bd2e277bd7cf2d7e362da0602d31f9f7a893132a8ce96877369d1b74968	RESULT K22_4S_c6.lean rc=0 errors=0 sec=2 peakMB=564
+lean/K22_4S_c7.lean	bfb4c161502e8b1ff68db5e473f450d43dd1726adef46ed415388d146ab9af0e	RESULT K22_4S_c7.lean rc=0 errors=0 sec=3 peakMB=555
+lean/K22_4S_split.lean	dea2f4fb1c2f45b107046e7d10d3e60366c5e9be8f442e84fc9c49a78ebf9916	RESULT K22_4S_split.lean rc=0 errors=0 sec=0 peakMB=398 axioms: [propext, Classical.choice, Quot.sound] axioms: [propext, Quot.sound]
+lean/K22_4S_RED_del.lean	5b135edb4bd31b9baa1f0b6d32ca03f7036195f96fb844f535c6ac3ff75f96f0	RESULT K22_4S_RED_del.lean rc=1 errors=1 sec=2 peakMB=562
+lean/K22_4S_RED_r.lean	b105e5433229e6a387c8b64562e184727f5535abaf12bdd2161cc151f3cf998f	RESULT K22_4S_RED_r.lean rc=1 errors=1 sec=0 peakMB=500
