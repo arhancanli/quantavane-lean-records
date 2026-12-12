@@ -41,7 +41,7 @@ was checked separately by two programs (a full subset-sum computation over C_6^1
 
 - `C6Main_red2.lean` (strong): changes ONE term of the 66-term family. The generator V 3 is replaced by -(V 0), the
   whole C6Main chain is run on the changed sequence, and the file claims the changed 66-term family is zero-sum
-  free. That is false: the file proves (and the build accepts) `witness_V` (V' 0 + V' 3 = 0) and `witness_66` (the
+  free. That is false: the file also states, and must accept, `witness_V` (V' 0 + V' 3 = 0) and `witness_66` (the
   images of V' 0 and V' 3 in the 66-term family sum to 0 in C_6^13). The claim must fail at the decision step that
   finds the zero sum, `V'_check`. Status 12 December 2026: our first run stopped at
   its 570 s time limit while still loading Mathlib from disk (1.8 s of CPU time, no line of the file elaborated);
