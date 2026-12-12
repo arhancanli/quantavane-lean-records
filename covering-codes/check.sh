@@ -15,7 +15,7 @@ for f in CovNSplit K16_3 K16_3_RED_del K16_3_RED_r K22_7NS_D K22_7NS_c0 K22_7NS_
   echo "RESULT $f.lean rc=$rc errors=$(grep -c error $f.out) $(grep -o 'axioms: \[.*\]' $f.out | sort -u | tr '\n' ' ')"
   case $f in *RED*) [ $rc -ne 0 ] || bad=1;; *) [ $rc -eq 0 ] || bad=1;; esac
 done
-for f in CovADSNodup K16_3B K16_3B_RED_del K16_3B_RED_r ADSNodup_K24_8A ADSNodup_K26_5A ADSNodup_K26_9A ADSNodup_K27_8A ADSNodup_K28_10A ADSNodup_K28_6A ADSNodup_K29_9A ADSNodup_K31_10A ADSNodup_RED; do
+for f in CovADSNodup K16_3C K16_3C_RED_del K16_3C_RED_r K16_3B K16_3B_RED_del K16_3B_RED_r ADSNodup_K24_8A ADSNodup_K26_5A ADSNodup_K26_9A ADSNodup_K27_8A ADSNodup_K28_10A ADSNodup_K28_6A ADSNodup_K29_9A ADSNodup_K31_10A ADSNodup_RED; do
   "$L" -o $f.olean $f.lean > $f.out 2>&1; rc=$?
   echo "RESULT $f.lean rc=$rc errors=$(grep -c error $f.out) $(grep -o 'axioms: \[.*\]' $f.out | sort -u | tr '\n' ' ')"
   case $f in *RED*) [ $rc -ne 0 ] || bad=1;; *) [ $rc -eq 0 ] || bad=1;; esac
