@@ -263,14 +263,14 @@ problem, not a resolution. No `sorry`, no `native_decide`; `#print axioms` gives
 ### 6b. A CHECK for the projective plane of order 11 (`erdos-1159/Erdos1159PG11.lean`)
 
 This entry is a CHECK, not a new result: Plasma already published a C = 4 set for the plane of order 11. What we add is
-an independent witness and its kernel-checked Lean proof.
+a witness found independently and its kernel-checked Lean proof.
 
 Added 12 December 2026. Same file pattern for the cyclic plane of order 11 (points Z/133, lines D + j for the Singer
 difference set D = {12, 30, 34, 39, 45, 64, 96, 108, 122, 124, 125, 132}, built from the trace-0 plane of GF(11^3)).
 Here neither subgroup (the multiples of 7, or of 19) meets every line, so S
 is an explicit 21-point set found by an exact constraint solver (OR-Tools CP-SAT):
 S = {0, 18, 20, 23, 29, 30, 46, 53, 54, 56, 58, 62, 68, 71, 96, 97, 98, 99, 105, 113, 132}. Every line meets S in 1 to 4
-points. A C = 4 set for order 11 was already published by Plasma; ours is a different set, and what this entry contributes is the
+points. A C = 4 set for order 11 was already published by Plasma; ours was found independently (we have not compared the two sets), and what this entry adds is the
 kernel-checked Lean proof on Mathlib's `Configuration.ProjectivePlane`. Whether C = 3 is possible for this plane is open to us (the
 solver returned UNKNOWN in 45 s).
 
