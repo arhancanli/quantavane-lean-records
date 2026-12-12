@@ -1,0 +1,25 @@
+START TK4 Sat Dec 12 12:27:37 +04 2026
+RESULT TK4/Defs rc=0 errors=0 peakMB=428 sec=1 
+RESULT TK4/Pts rc=0 errors=0 peakMB=395 sec=0 
+RESULT TK4/M0 rc=0 errors=0 peakMB=408 sec=1 
+RESULT TK4/M1 rc=0 errors=0 peakMB=413 sec=0 
+RESULT TK4/M2 rc=0 errors=0 peakMB=398 sec=0 
+RESULT TK4/P0 rc=0 errors=0 peakMB=750 sec=3 
+RESULT TK4/Main rc=0 errors=0 peakMB=407 sec=1 'TK4.cphf' depends on axioms: [propext, Classical.choice, Quot.sound]
+END Sat Dec 12 12:27:43 +04 2026
+START TK4R Sat Dec 12 12:27:43 +04 2026
+RESULT TK4R/Defs rc=0 errors=0 peakMB=428 sec=0 
+RESULT TK4R/Pts rc=0 errors=0 peakMB=395 sec=0 
+RESULT TK4R/M0 rc=0 errors=0 peakMB=408 sec=1 
+RESULT TK4R/M1 rc=0 errors=0 peakMB=409 sec=0 
+RESULT TK4R/M2 rc=0 errors=0 peakMB=399 sec=0 
+RESULT TK4R/P0 rc=1 errors=1 peakMB=386 sec=1 
+END Sat Dec 12 12:27:45 +04 2026
+START TK16 Sat Dec 12 12:27:45 +04 2026
+RESULT TK16/Defs rc=0 errors=0 peakMB=513 sec=4 
+RESULT TK16/Pts rc=0 errors=0 peakMB=552 sec=3 
+RESULT TK16/M0 rc=0 errors=0 peakMB=477 sec=4 
+RESULT TK16/M1 rc=0 errors=0 peakMB=509 sec=3 
+RESULT TK16/M2 rc=0 errors=0 peakMB=476 sec=3 
+RESULT TK16/M3 rc=0 errors=0 peakMB=507 sec=3 
+END Sat Dec 12 12:28:05 +04 2026

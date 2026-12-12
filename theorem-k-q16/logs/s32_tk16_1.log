@@ -1,0 +1,30 @@
+START TK16 Sat Dec 12 12:42:21 +04 2026
+RESULT TK16/M5 rc=0 errors=0 peakMB=475 sec=5 
+RESULT TK16/M6 rc=0 errors=0 peakMB=476 sec=4 
+RESULT TK16/M7 rc=0 errors=0 peakMB=475 sec=3 
+RESULT TK16/M8 rc=0 errors=0 peakMB=511 sec=4 
+RESULT TK16/M9 rc=0 errors=0 peakMB=478 sec=5 
+RESULT TK16/M10 rc=0 errors=0 peakMB=472 sec=5 
+RESULT TK16/M11 rc=0 errors=0 peakMB=475 sec=5 
+RESULT TK16/M12 rc=0 errors=0 peakMB=475 sec=4 
+RESULT TK16/M13 rc=0 errors=0 peakMB=474 sec=5 
+RESULT TK16/M14 rc=0 errors=0 peakMB=480 sec=5 
+RESULT TK16/M15 rc=0 errors=0 peakMB=480 sec=4 
+RESULT TK16/M16 rc=0 errors=0 peakMB=480 sec=4 
+RESULT TK16/M17 rc=0 errors=0 peakMB=479 sec=3 
+RESULT TK16/M18 rc=0 errors=0 peakMB=478 sec=3 
+RESULT TK16/M19 rc=0 errors=0 peakMB=478 sec=4 
+RESULT TK16/M20 rc=0 errors=0 peakMB=477 sec=4 
+RESULT TK16/M21 rc=0 errors=0 peakMB=477 sec=3 
+RESULT TK16/M22 rc=0 errors=0 peakMB=477 sec=4 
+RESULT TK16/M23 rc=0 errors=0 peakMB=509 sec=3 
+RESULT TK16/M24 rc=0 errors=0 peakMB=477 sec=4 
+RESULT TK16/M25 rc=0 errors=0 peakMB=477 sec=3 
+RESULT TK16/P0 rc=0 errors=0 peakMB=909 sec=33 
+RESULT TK16/P1 rc=0 errors=0 peakMB=902 sec=33 
+RESULT TK16/P2 rc=0 errors=0 peakMB=966 sec=35 
+RESULT TK16/P3 rc=0 errors=0 peakMB=987 sec=51 
+RESULT TK16/P4 rc=0 errors=0 peakMB=1001 sec=55 
+RESULT TK16/P5 rc=0 errors=0 peakMB=966 sec=47 
+RESULT TK16/P6 rc=0 errors=0 peakMB=962 sec=49 
+./s31_tk16.sh:12: bad math expression: operand expected at `/ 1048576 '

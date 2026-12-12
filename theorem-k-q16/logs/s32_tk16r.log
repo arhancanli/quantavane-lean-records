@@ -1,0 +1,4 @@
+START TK16R Sat Dec 12 12:57:53 +04 2026
+RESULT TK16R/Defs rc=0 errors=0 peakMB=507 sec=4 
+RESULT TK16R/P0 rc=1 errors=8 peakMB=418 sec=0 
+END Sat Dec 12 12:57:57 +04 2026

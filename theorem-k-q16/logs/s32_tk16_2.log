@@ -1,0 +1,11 @@
+START TK16 Sat Dec 12 12:50:54 +04 2026
+RESULT TK16/P7 rc=0 errors=0 peakMB=910 sec=51 
+RESULT TK16/P8 rc=0 errors=0 peakMB=1076 sec=52 
+RESULT TK16/P9 rc=0 errors=0 peakMB=1007 sec=45 
+RESULT TK16/P10 rc=0 errors=0 peakMB=1062 sec=51 
+RESULT TK16/P11 rc=0 errors=0 peakMB=1028 sec=51 
+RESULT TK16/P12 rc=0 errors=0 peakMB=1065 sec=54 
+RESULT TK16/P13 rc=0 errors=0 peakMB=1160 sec=47 
+RESULT TK16/P14 rc=0 errors=0 peakMB=1126 sec=20 
+RESULT TK16/Main rc=0 errors=0 peakMB=741 sec=10 'TK16.cphf' depends on axioms: [propext, Classical.choice, Quot.sound]
+END Sat Dec 12 12:57:15 +04 2026
