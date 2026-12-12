@@ -31,8 +31,42 @@ the non-cube hypothesis to "c + 1 is a non-cube" (3 errors).
 These were built on 12 Dec 2026, 15:18 +0400, with Lean 4 v4.35.0 (core only, no Mathlib). The full log is in
 `RESULTS_20261212.log`. To re-run: `LEAN=~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean ./check.sh`.
 
-What is still needed for a given q = 4^s: a `Lean.Grind.Field` instance for GF(q) of characteristic 2, and one
-`decide` showing that a chosen c is a non-cube (q cases). The general fact "GF(4^s) exists and has a non-cube"
-needs Mathlib (GaloisField, cyclic unit group) and is not formalized here. The earlier per-q builds
-(theorem-k-q16, theorem-k-q64) check the explicit Singer-exponent arrays by computation. This file proves the
-theorem itself.
+## Concrete fields and the CPHF (step 2, 12 Dec 2026, 15:40 +0400)
+
+`TKGF.lean` builds GF(16) = GF(4)[t]/(t^2 + t + w) and GF(64) = GF(4)[b]/(b^3 - w) as `Lean.Grind.Field` instances
+of characteristic 2 (polynomial basis over GF(4); the ring laws come from a generic quadratic or cubic extension
+proved by `grind`; the inverse is x^(q-2), checked on all q elements by `decide`). One `decide` each shows a
+non-cube: c16 = w in GF(16) and b in GF(64). Then:
+
+- `TKGF.theoremK_q16`, `TKGF.theoremK_q64`: Theorem K over GF(16) and GF(64), taken directly from `TKG.theoremK`.
+- `TKGF.field_q16`, `TKGF.field_q64`: GF(16)[b]/(b^3 - w) = GF(4096) and GF(64)[b]/(b^3 - b) = GF(2^18) are fields.
+- `TKGF.IsCPHF3 n k A`: an n x k array with entries in F^3 such that any three distinct columns have a row whose three
+  entries have nonzero determinant (are linearly independent over F). This is the definition of a CPHF(n; k, |F|, 3).
+- `TKGF.cphf_of_reps`: for any char-2 field F, any non-cube c and any N points x_i of K = F[b]/(b^3 - c) that are
+  pairwise independent, with inverses, the 3 x 2N Theorem K array (rows x, x^-1 or b x^-1, x or b x) is a
+  CPHF(3; 2N, |F|, 3). With all N = q^2 + q + 1 points of PG(2, q) this gives CPHF(3; 2(q^2+q+1), q, 3).
+- `TKGF.cphf_q4`: the explicit 3 x 42 array over GF(4) (the 21 points g^k of PG(2,4), g = 1 + b^2 in GF(64)) is a
+  CPHF(3; 42, 4, 3).
+- `TKGF16C.cphf_q16` (`TKGF16C.lean`): the explicit 3 x 546 array over GF(16) (the 273 points g^k of PG(2,16) in
+  GF(4096)) is a CPHF(3; 546, 16, 3). Pairwise independence of all 37,128 point pairs is one kernel `decide` of a
+  list checker (`pairsB`), proved sound in `TKGF.pairsB_sound`.
+- `TKGF.cphf_q16_of_reps`, `TKGF.cphf_q64_of_reps`: the same for q = 16 and q = 64 from any listing of the points
+  (q = 64 has 4,161 points and 8.7 million pairs; that listing is not decided here).
+
+Reds (all must fail): `red/TKGFRedCube.lean` uses c16 = 1, a cube (3 errors, at the non-cube `decide`);
+`red/TKGFRedRep.lean` repeats a point of PG(2,4) (1 error, at the pair check); `red/TKGF16CRedRep.lean` repeats a
+point of PG(2,16) (1 error, at `pairs16`).
+
+    RESULT TKGF rc=0 errors=0  theoremK_q16, field_q16, theoremK_q64, field_q64, cphf_of_reps, cphf_q4:
+           each depends on axioms: [propext, Classical.choice, Quot.sound]   (about 7 s, 0.5 GB)
+    RESULT TKGF16C rc=0 errors=0 'TKGF16C.cphf_q16' depends on axioms: [propext, Classical.choice, Quot.sound]
+           (39 s, peak 4.8 GB)
+    RESULT TKGFRedCube rc=1 errors=3   RESULT TKGFRedRep rc=1 errors=1   RESULT TKGF16CRedRep rc=1 errors=1
+
+Built on 12 Dec 2026, 15:38-15:40 +0400 from this folder with `check.sh` (log `RESULTS_20261212b.log`). The point
+lists come from `fields/gen_reps.py` and `fields/gen_q16.py`, an independent Python model of the same fields that
+also checks the inverses, the non-cubes and pairwise independence before the Lean files are written (regenerating
+gives byte-identical files).
+
+What is still open: the general fact "GF(4^s) exists and has a non-cube" for every s needs Mathlib (GaloisField,
+cyclic unit group) and is not formalized here; the explicit q = 64 array (8,322 columns) is not decided.
