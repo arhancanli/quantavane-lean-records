@@ -1,0 +1,16 @@
+# Erdos 542 only_two, n <= 12: our run of 12 Dec 2026 13:15-13:19 +0400 (Lean v4.35.0, Mathlib project of the lab)
+65a79c7d80e8341703a784c1e09ab949c5fb65a64ec1bca6dd94cb04e68af108  Erdos542Bitmask.lean
+996c29a0fb29ad036f754a2e984a3fea721696ed17e381788664de649557da09  check542_fractions.py
+e4e7e5654b3b08eba5f2c80e7347dcf47b84e5150d7617d84fc20e643f84f732  check.sh
+START Sat Dec 12 13:15:26 +04 2026
+exit green 0
+'Erdos542.only_two_le_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+      166.53 real        17.46 user         4.37 sys
+R1.lean:117:47: error: Tactic `rfl` failed: The left-hand side
+exit red1 1 (must be nonzero)
+R2.lean:37:23: error: (kernel) application type mismatch
+R2.lean:115:19: error: Application type mismatch: The argument
+exit red2 1 (must be nonzero)
+RESULT Sat Dec 12 13:19:40 +04 2026
+hits [(2, 3, 5), (3, 4, 5, 7, 11)] bad []
+RESULT PASS

@@ -220,6 +220,26 @@ the covering statement; it also has sanity theorems (repetition code, Hamming [7
 - Re-check: `covering-codes/check.sh ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean` (about 12 minutes, most of it the 16 K28_8NS chunk files of about 35 s each; K21_4 needs about 8 GB of
   memory, the others under 1 GB).
 
+## 5. Erdos Problem 542, variant `only_two`, for n <= 12, checked in Lean 4 (`erdos-542/`)
+
+Added 12 December 2026. Statement (the formal-conjectures entry `erdos_542.variants.only_two`, restricted to n <= 12):
+if A is a subset of {1, ..., n} with n < lcm(a, b) for all distinct a, b in A (`IsLcmFree`, copied verbatim) and
+sum_{a in A} 1/a > 1, then A = {2, 3, 5} or A = {3, 4, 5, 7, 11}. This is a finite check, not a resolution of the
+problem; it is stated over Mathlib's `Finset` and real numbers.
+
+How the proof is built (`erdos-542/Erdos542Bitmask.lean`): the kernel evaluates only a Boolean check on bitmasks
+m < 2^(n+1) (bit a = element a, integer weights 27720/a with 27720 = lcm(1..12)), split into 13 separate kernel terms
+(one per n). A decoder lemma, proved once from Mathlib's `Finset.toFinset_bitIndices_sum_two_pow`, shows that bit i of
+sum_{a in A} 2^a is set exactly when i is in A; the real sum of reciprocals is linked to the integer sum by a proved
+identity. No `sorry`, no `native_decide`; `#print axioms` gives only `propext`, `Classical.choice`, `Quot.sound`.
+
+- Re-check: `sh erdos-542/check.sh /path/to/a/Mathlib-project-on-Lean-v4.35.0` (a few minutes; about 7.5 GB peak with
+  Mathlib loaded). It runs the green file and two red controls that must fail: red 1 claims {3, 4, 5, 7, 13}; red 2
+  removes the {3, 4, 5, 7, 11} escape from the kernel check, which the kernel must refuse.
+- Independent second check in plain Python with exact fractions and no bitmasks: `python3 erdos-542/check542_fractions.py`
+  (prints `RESULT PASS`, under a second).
+- `erdos-542/RESULTS.txt`: sha256 of each file and the RESULT lines of our run, verbatim.
+
 ## Cite
 
 See `CITATION.cff`. Corrections welcome: arhan@quantavane.com.
