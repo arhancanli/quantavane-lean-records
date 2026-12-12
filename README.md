@@ -165,10 +165,11 @@ the covering statement; it also has sanity theorems (repetition code, Hamming [7
   C2 with radius R2-1: the kernel refuses both normality claims.
 - K26_5B (3948 words, `codes/K2_26_5/K26_5_ads180x44_M3948L.txt`) supersedes K26_5A: the same ADS route as K26_5A
   (CovADS ads_cover with nchk normality of both parts, `K26_5B_card` states the list length; distinctness is checked
-  by check_words.py, not yet in Lean); red controls (one C1 word deleted, C2 radius one less) refused. C1 = K16_3X
-  (180 words, our K(16,3) record of 12 Dec) with coordinates 7 and 15 swapped, C2 = a K(11,2) code with 44 words with
-  coordinates 0 and 1 swapped (normal at the shared coordinate); found by d3s26/ads26.py, checked by covchk_dilate,
-  covchk_ball and covchk_py2 over all 2^26 words.
+  by check_words.py and in Lean: `ADSNodup_K26_5B.lean` proves `K26_5B_size` (length 3948 and no repeated word, 12 Dec
+  2026), red `ADSNodup_K26_5B_RED.lean` (C2 listed twice) refused); red controls (one C1 word deleted, C2 radius one
+  less) refused. C1 = K16_3X (180 words, our K(16,3) record of 12 Dec) with coordinates 7 and 15 swapped, C2 = a
+  K(11,2) code with 44 words with coordinates 0 and 1 swapped (normal at the shared coordinate); found by
+  d3s26/ads26.py, checked by covchk_dilate, covchk_ball and covchk_py2 over all 2^26 words.
 - K16_3 (190 words, `codes/K2_16_3/K16_3L_230877172_M190.txt`; table upper bound 192 from Hämäläinen, Honkala,
   Litsyn and Östergård, 1995) is checked directly like K17_3, with distinctness in `K16_3_card`. Found by the matrix
   method (lifting from a 12 x 16 to a 16 x 16 matrix).
