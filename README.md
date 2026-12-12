@@ -240,6 +240,26 @@ identity. No `sorry`, no `native_decide`; `#print axioms` gives only `propext`, 
   (prints `RESULT PASS`, under a second).
 - `erdos-542/RESULTS.txt`: sha256 of each file and the RESULT lines of our run, verbatim.
 
+## 6. Erdos Problem 1159 with C = 4 for the projective plane of order 16, checked in Lean 4 (`erdos-1159/`)
+
+Added 12 December 2026. Erdos Problem 1159 (open; formal-conjectures `erdos_1159`) asks whether some constant C > 1
+works for every finite projective plane: a point set S with 1 <= |S n l| <= C for every line l. This folder proves the
+inner statement with C = 4 for one plane: the cyclic plane of order 16 (points Z/273, lines D + j for the Singer
+difference set D = {0, 27, 59, 75, 83, 87, 89, 90, 108, 125, 130, 159, 169, 182, 227, 236, 247}), with S = the 39
+multiples of 7. The file first proves that this incidence structure is a Mathlib `Configuration.ProjectivePlane`
+(two distinct lines meet, two distinct points are joined, the meeting point is unique, a non-degenerate quadrilateral
+exists), using a kernel-checked fact that every nonzero residue mod 273 is a - b for exactly one pair in D. That this
+plane is PG(2,16) is Singer's theorem (1938), not formalised here. One plane and one constant: a data point for the
+problem, not a resolution. No `sorry`, no `native_decide`; `#print axioms` gives only `propext`, `Classical.choice`,
+`Quot.sound`.
+
+- Re-check: `sh erdos-1159/check.sh /path/to/a/Mathlib-project-on-Lean-v4.35.0` (a few minutes; about 7 GB peak with
+  Mathlib loaded). Red 1 claims every line meets S in at most 3 points (117 lines meet it in 4); red 2 replaces 247 by
+  248 in D, which is then not a difference set. Both must fail.
+- Independent second check in plain Python: `python3 erdos-1159/check1159_pg16.py` (difference set, direct check that
+  every two points lie on exactly one line, line loads 1..4, the reds, the quadrilateral; prints `RESULT PASS`).
+- `erdos-1159/RESULTS.txt`: sha256 of each file and the RESULT lines of our run, verbatim.
+
 ## Cite
 
 See `CITATION.cff`. Corrections welcome: arhan@quantavane.com.

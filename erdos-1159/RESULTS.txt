@@ -1,0 +1,22 @@
+# Erdos 1159, C = 4, cyclic plane of order 16: our run of 12 Dec 2026 (Lean v4.35.0, Mathlib project of the lab)
+44cc8b4a248efa2265406d4ee9aef5be3fbe54da1bbda485aee88fd234d80e93  Erdos1159PG16.lean
+92579fb4884f74f382ef4d3c671dfb8bdc002083433f7ff562cc127e55fd24b7  check1159_pg16.py
+f69dd0abac96ea1ea311aade96039f562e818bbb94035a6fb40a10ae60c487a3  check.sh
+START Sat Dec 12 13:49:11 +04 2026
+forbidden tokens: 0
+exit green 0
+'Erdos1159PG16.cap4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1159PG16.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1159PG16.erdos_1159_pg16_C4' depends on axioms: [propext, Classical.choice, Quot.sound]
+      315.41 real        31.93 user        19.76 sys
+/private/tmp/claude-501/s/044766579674/scratchpad/red1159/R1.lean:122:2: error: Tactic `decide` proved that the proposition
+/private/tmp/claude-501/s/044766579674/scratchpad/red1159/R1.lean:132:2: error: Type mismatch
+exit red1 1 (must be nonzero)
+/private/tmp/claude-501/s/044766579674/scratchpad/red1159/R2.lean:37:2: error: Tactic `decide` proved that the proposition
+/private/tmp/claude-501/s/044766579674/scratchpad/red1159/R2.lean:41:2: error: Tactic `decide` proved that the proposition
+exit red2 1 (must be nonzero)
+RESULT Sat Dec 12 14:02:54 +04 2026
+--- python3 check1159_pg16.py
+planar True incidence_unique True |S| 39 loads min 1 max 4 count4 117
+red1 (<=3) holds? False | red3 D[-1]=248 planar? False | 1 in D? False | config (0, 91, 1, 0, 1, 2)
+RESULT PASS
