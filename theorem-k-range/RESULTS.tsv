@@ -1,3 +1,11 @@
 file	sha256	RESULT line of our run (12 December 2026), verbatim
 CertB_s44_RED.lean	974a7307009b402d4e5b408174064286cc98124dce16016496b1a58f10b2745d	RESULT CertB_s44_RED.lean rc=1 errors=2 sorry=1 secs=987 axioms=dependsonaxioms:[propext,sorryAx,Classical.choice,Quot.sound]
 CertB_s44.lean	d1140576159ac5486d9f5d7ee492da0fd66f9b48316c8d1ca1c37b4a9402f520	RESULT CertB_s44.lean rc=0 errors=0 sorry=0 secs=1830 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+CertB_s45_RED.lean	de83fc5938af652668258941e4649d6bd68476f9c25554c2f94207c32e9b37f8	RESULT CertB_s45_RED.lean rc=1 errors=2 sorry=1 secs=1585 axioms=dependsonaxioms:[propext,sorryAx,Classical.choice,Quot.sound]
+CertB_s45.lean	167973500b266a9726ab434bd44137dcda4167feb331eb9a9f7c6aa3512d8933	RESULT CertB_s45.lean rc=0 errors=0 sorry=0 secs=2007 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+CertB_s46_RED.lean	5afccb867eb56a719d3c1aa39e9b569c7c67218b8e268e13a8bb66775a34c6f9	RESULT CertB_s46_RED.lean rc=1 errors=2 sorry=1 secs=1045 axioms=dependsonaxioms:[propext,sorryAx,Classical.choice,Quot.sound]
+CertB_s46.lean	91edd9821bcc4cf70d4fa3a6521802bc74d765feaeb8451ced83e3ae130d1bb0	RESULT CertB_s46.lean rc=0 errors=0 sorry=0 secs=1582 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+CertB_s47_RED.lean	28595beb5fe198f68011e843d1f4e148a103c17e5e524541b8efe2f5ae6f8a3b	RESULT CertB_s47_RED.lean rc=1 errors=2 sorry=1 secs=940 axioms=dependsonaxioms:[propext,sorryAx,Classical.choice,Quot.sound]
+CertB_s47.lean	384afafd25285e8c1027bbe4ddd90001920736da867a9fd3e0a3e2295b2ceef3	RESULT CertB_s47.lean rc=0 errors=0 sorry=0 secs=841 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+CertB_s48_RED.lean	f569b404ba055f788b373a7980317298276e99f1a774305d88ebfb5e689fbd3b	RESULT CertB_s48_RED.lean rc=1 errors=2 sorry=1 secs=390 axioms=dependsonaxioms:[propext,sorryAx,Classical.choice,Quot.sound]
+CertB_s48.lean	eef00a7a0a5a43cb0193070db3cbc16df91e53f6749152bb386a9783b74abfd4	RESULT CertB_s48.lean rc=0 errors=0 sorry=0 secs=733 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
