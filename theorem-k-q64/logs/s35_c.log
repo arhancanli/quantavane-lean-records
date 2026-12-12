@@ -1,0 +1,10 @@
+START TK64I Sat Dec 12 14:14:01 +04 2026
+SKIP Alg (olean exists)
+SKIP Tab (olean exists)
+RESULT TK64I/MI0 rc=0 errors=0 peakMB=1768 sec=105 
+RESULT TK64I/MI1 rc=0 errors=0 peakMB=1592 sec=101 
+RESULT TK64I/MI2 rc=0 errors=0 peakMB=1661 sec=98 
+RESULT TK64I/MI3 rc=0 errors=0 peakMB=1602 sec=119 
+RESULT TK64I/MI4 rc=0 errors=0 peakMB=2131 sec=112 
+BUDGET stop before MI5
+END Sat Dec 12 14:22:56 +04 2026

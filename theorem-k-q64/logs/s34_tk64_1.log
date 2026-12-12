@@ -1,0 +1,5 @@
+START TK64 Sat Dec 12 13:19:47 +04 2026
+RESULT TK64/Defs rc=0 errors=0 peakMB=5121 sec=170 
+RESULT TK64/M0 rc=0 errors=0 peakMB=1663 sec=59 
+RESULT TK64/P0 rc=1 errors=0 peakMB=4938 sec=57 
+END Sat Dec 12 13:24:33 +04 2026

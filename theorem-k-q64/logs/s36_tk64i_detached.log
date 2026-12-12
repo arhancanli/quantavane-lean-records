@@ -1,0 +1,33 @@
+START TK64I Sat Dec 12 14:25:59 +04 2026
+SKIP Alg (olean exists)
+SKIP Tab (olean exists)
+SKIP MI0 (olean exists)
+SKIP MI1 (olean exists)
+SKIP MI2 (olean exists)
+SKIP MI3 (olean exists)
+SKIP MI4 (olean exists)
+RESULT TK64I/MI5 rc=0 errors=0 peakMB=2132 sec=104 
+RESULT TK64I/MI6 rc=0 errors=0 peakMB=1985 sec=97 
+RESULT TK64I/MI7 rc=0 errors=0 peakMB=1976 sec=121 
+RESULT TK64I/MI8 rc=0 errors=0 peakMB=1927 sec=115 
+RESULT TK64I/MI9 rc=0 errors=0 peakMB=2032 sec=96 
+RESULT TK64I/MI10 rc=0 errors=0 peakMB=2000 sec=90 
+RESULT TK64I/MI11 rc=0 errors=0 peakMB=2000 sec=81 
+RESULT TK64I/MI12 rc=0 errors=0 peakMB=1962 sec=50 
+RESULT TK64I/PI0 rc=0 errors=0 peakMB=1192 sec=5 
+RESULT TK64I/PI1 rc=0 errors=0 peakMB=1185 sec=5 
+RESULT TK64I/PI2 rc=0 errors=0 peakMB=1181 sec=5 
+RESULT TK64I/PI3 rc=0 errors=0 peakMB=1173 sec=4 
+RESULT TK64I/PI4 rc=0 errors=0 peakMB=1324 sec=6 
+RESULT TK64I/PI5 rc=0 errors=0 peakMB=1346 sec=5 
+RESULT TK64I/PI6 rc=0 errors=0 peakMB=1341 sec=5 
+RESULT TK64I/PI7 rc=0 errors=0 peakMB=1280 sec=6 
+RESULT TK64I/PI8 rc=0 errors=0 peakMB=702 sec=2 
+RESULT TK64I/PI9 rc=0 errors=0 peakMB=1324 sec=6 
+RESULT TK64I/PI10 rc=0 errors=0 peakMB=1317 sec=6 
+RESULT TK64I/PI11 rc=0 errors=0 peakMB=1313 sec=7 
+RESULT TK64I/PI12 rc=0 errors=0 peakMB=1305 sec=5 
+RESULT TK64I/PI13 rc=0 errors=0 peakMB=552 sec=1 
+RESULT TK64I/Main rc=0 errors=0 peakMB=475 sec=1 'TK64.cphf_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+END Sat Dec 12 14:39:44 +04 2026
+END tk64i Sat Dec 12 14:39:44 +04 2026

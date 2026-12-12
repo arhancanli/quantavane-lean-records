@@ -1,0 +1,10 @@
+START TK4I Sat Dec 12 14:06:42 +04 2026
+RESULT TK4I/Alg rc=0 errors=0 peakMB=540 sec=2 
+RESULT TK4I/Tab rc=0 errors=0 peakMB=415 sec=0 
+RESULT TK4I/MI0 rc=0 errors=0 peakMB=411 sec=1 
+RESULT TK4I/PI0 rc=0 errors=0 peakMB=412 sec=1 
+RESULT TK4I/Main rc=0 errors=0 peakMB=429 sec=0 'TK4.cphf_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+END Sat Dec 12 14:06:46 +04 2026
+START TK16C Sat Dec 12 14:06:46 +04 2026
+RESULT TK16C/Main rc=0 errors=0 peakMB=1488 sec=35 'TK16C.cphf' depends on axioms: [propext, Classical.choice, Quot.sound]
+END Sat Dec 12 14:07:21 +04 2026

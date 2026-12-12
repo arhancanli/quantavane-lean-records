@@ -1,0 +1,28 @@
+START TK16I Sat Dec 12 14:08:23 +04 2026
+RESULT TK16I/Alg rc=0 errors=0 peakMB=531 sec=1 
+RESULT TK16I/Tab rc=0 errors=0 peakMB=668 sec=3 
+RESULT TK16I/MI0 rc=0 errors=0 peakMB=674 sec=14 
+RESULT TK16I/PI0 rc=0 errors=0 peakMB=646 sec=3 
+RESULT TK16I/Main rc=0 errors=0 peakMB=428 sec=1 'TK16.cphf_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+END Sat Dec 12 14:08:45 +04 2026
+START TK4RI Sat Dec 12 14:08:45 +04 2026
+RESULT TK4RI/Alg rc=0 errors=0 peakMB=533 sec=1 
+RESULT TK4RI/MI0 rc=0 errors=0 peakMB=411 sec=1 
+RESULT TK4RI/PI0 rc=1 errors=2 peakMB=387 sec=0 
+END Sat Dec 12 14:08:47 +04 2026
+START TK4RI Sat Dec 12 14:08:47 +04 2026
+RESULT TK4RI/Tab rc=1 errors=1 peakMB=403 sec=0 
+END Sat Dec 12 14:08:47 +04 2026
+START TK16RI Sat Dec 12 14:08:47 +04 2026
+RESULT TK16RI/Alg rc=0 errors=0 peakMB=531 sec=2 
+RESULT TK16RI/MI0 rc=0 errors=0 peakMB=674 sec=14 
+RESULT TK16RI/PI0 rc=1 errors=2 peakMB=391 sec=0 
+END Sat Dec 12 14:09:03 +04 2026
+START TK16RI Sat Dec 12 14:09:03 +04 2026
+RESULT TK16RI/Tab rc=1 errors=1 peakMB=515 sec=3 
+END Sat Dec 12 14:09:06 +04 2026
+START TK64I Sat Dec 12 14:09:06 +04 2026
+RESULT TK64I/Alg rc=0 errors=0 peakMB=547 sec=1 
+RESULT TK64I/Tab rc=0 errors=0 peakMB=4738 sec=102 
+RESULT TK64I/MI0 rc=1 errors=0 peakMB=4113 sec=123 
+END Sat Dec 12 14:12:52 +04 2026
