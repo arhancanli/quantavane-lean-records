@@ -29,13 +29,14 @@ program: mmbin2 on K(15,3) with the three seeds above (240 s each, in parallel),
 54-word starts, ads_search.py (output compared with EXPECTED_ADS.txt).
 
 Result on 12 Dec 2026 (Apple M-series, load ~50): mmbin2 reached 104 words with all three seeds, each checked by
-check_cover.py:
-    K15_3_9414860_M104.txt: FAIL n 15 M 104 distinct 104 radius 120 claimed 3
-    K15_3b_968650434_M104.txt: FAIL n 15 M 104 distinct 104 radius 120 claimed 3
-    K15_3L_1005572896_M104.txt: FAIL n 15 M 104 distinct 104 radius 120 claimed 3
-    red control (same file, radius 2 claimed): FAIL n 15 M 104 distinct 104 radius 120 claimed 2
-(Correction 12 Dec: the first version of check_cover.py started distances at 255, which wraps in uint8 and gave
-radius 1; it now starts at 120 and the published code A gives radius exactly 3.)
+check_cover.py (last line = the published code A):
+    K15_3_9414860_M104.txt: PASS n 15 M 104 distinct 104 radius 3 claimed 3
+    K15_3b_968650434_M104.txt: PASS n 15 M 104 distinct 104 radius 3 claimed 3
+    K15_3L_1005572896_M104.txt: PASS n 15 M 104 distinct 104 radius 3 claimed 3
+    K15_3_9414860_M104.txt: PASS n 15 M 104 distinct 104 radius 3 claimed 3
+    red control (first file, radius 2 claimed): FAIL n 15 M 104 distinct 104 radius 3 claimed 2
+(Correction 12 Dec: the first two versions of check_cover.py used an in-place relaxation that was wrong in uint8
+(radius 1, then 120); it is now a plain breadth-first dilation over all 2^n words.)
 wtabu from a random 54-word start (seed 1, 30 s) reached 47, not 44: the start of the original K(11,2) 44 run was not
 recorded, so this case is NOT reproduced yet. ads_search.py: result to be added after the run (it was still running when this
 README was written).
