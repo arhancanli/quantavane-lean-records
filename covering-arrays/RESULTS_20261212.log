@@ -1,0 +1,63 @@
+# RESULT lines of the Lean 4 (v4.35.0 + Mathlib) builds, 12 Dec 2026
+## run_bridge_s50.log
+START 2026-12-12 20:53:06 +0400
+RESULT BRIDGE4.lean rc=0 errors=0 sorry=0 secs=67 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound] 
+RESULT BRIDGE4_RED.lean rc=1 errors=1 sorry=0 secs=54 axioms=none
+END 2026-12-12 20:55:07 +0400
+## run_apply_20261212_s49.log
+START 2026-12-12 20:50:08 +0400
+RESULT apply/CA_SCPHF_3_7_4_234.lean rc=0 errors=0 sorry=0 secs=95 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT apply/CA_SCPHF_3_5_5_247.lean rc=0 errors=0 sorry=0 secs=57 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+END 2026-12-12 20:52:40 +0400
+## run_apply_20261212_s50.log
+START 2026-12-12 20:55:09 +0400
+RESULT apply/CA_SCPHF_4_7_4_62.lean rc=0 errors=0 sorry=0 secs=46 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+END 2026-12-12 20:55:55 +0400
+## run_ca_20261212_s49b.log
+START 2026-12-12 20:38:36 +0400 pid 8051
+RESULT split/SCPHF_4_7_4_62_RED/D.lean rc=0 errors=0 sorry=0 secs=1.05 peakMB=3 killed=0 axioms=none
+RESULT split/SCPHF_4_7_4_62_RED/L0000.lean rc=1 errors=1 sorry=0 secs=51.91 peakMB=591 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/D.lean rc=0 errors=0 sorry=0 secs=1.56 peakMB=408 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0000.lean rc=0 errors=0 sorry=0 secs=20.24 peakMB=767 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0001.lean rc=0 errors=0 sorry=0 secs=18.18 peakMB=758 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0002.lean rc=0 errors=0 sorry=0 secs=21.36 peakMB=764 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0003.lean rc=0 errors=0 sorry=0 secs=20.91 peakMB=713 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0004.lean rc=0 errors=0 sorry=0 secs=19.70 peakMB=731 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0005.lean rc=0 errors=0 sorry=0 secs=21.32 peakMB=713 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0006.lean rc=0 errors=0 sorry=0 secs=21.81 peakMB=694 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0007.lean rc=0 errors=0 sorry=0 secs=22.39 peakMB=626 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0008.lean rc=0 errors=0 sorry=0 secs=22.79 peakMB=654 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0009.lean rc=0 errors=0 sorry=0 secs=23.46 peakMB=615 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0010.lean rc=0 errors=0 sorry=0 secs=23.46 peakMB=585 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0011.lean rc=0 errors=0 sorry=0 secs=24.88 peakMB=564 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0012.lean rc=0 errors=0 sorry=0 secs=21.92 peakMB=529 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0013.lean rc=0 errors=0 sorry=0 secs=19.21 peakMB=582 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/L0014.lean rc=0 errors=0 sorry=0 secs=19.89 peakMB=485 killed=0 axioms=none
+RESULT split/SCPHF_3_7_4_234/G.lean rc=0 errors=0 sorry=0 secs=1.05 peakMB=395 killed=0 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT split/SCPHF_3_5_5_247/D.lean rc=0 errors=0 sorry=0 secs=1.57 peakMB=410 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0000.lean rc=0 errors=0 sorry=0 secs=25.09 peakMB=772 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0001.lean rc=0 errors=0 sorry=0 secs=23.88 peakMB=768 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0002.lean rc=0 errors=0 sorry=0 secs=18.13 peakMB=770 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0003.lean rc=0 errors=0 sorry=0 secs=14.49 peakMB=762 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0004.lean rc=0 errors=0 sorry=0 secs=15.56 peakMB=747 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0005.lean rc=0 errors=0 sorry=0 secs=14.52 peakMB=749 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0006.lean rc=0 errors=0 sorry=0 secs=16.09 peakMB=722 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0007.lean rc=0 errors=0 sorry=0 secs=16.06 peakMB=746 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0008.lean rc=0 errors=0 sorry=0 secs=15.56 peakMB=689 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0009.lean rc=0 errors=0 sorry=0 secs=21.25 peakMB=653 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0010.lean rc=0 errors=0 sorry=0 secs=21.37 peakMB=633 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0011.lean rc=0 errors=0 sorry=0 secs=19.21 peakMB=623 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0012.lean rc=0 errors=0 sorry=0 secs=17.66 peakMB=624 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0013.lean rc=0 errors=0 sorry=0 secs=17.62 peakMB=614 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0014.lean rc=0 errors=0 sorry=0 secs=17.62 peakMB=587 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0015.lean rc=0 errors=0 sorry=0 secs=16.05 peakMB=521 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0016.lean rc=0 errors=0 sorry=0 secs=12.91 peakMB=541 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/L0017.lean rc=0 errors=0 sorry=0 secs=3.62 peakMB=477 killed=0 axioms=none
+RESULT split/SCPHF_3_5_5_247/G.lean rc=0 errors=0 sorry=0 secs=1.05 peakMB=398 killed=0 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+END 2026-12-12 20:50:04 +0400
+## run_bridge_s49.log
+RESULT BRIDGE.lean rc=1 errors=4 sorry=2 secs=238 axioms=dependsonaxioms:[propext,sorryAx,Classical.choice,Quot.sound] 
+RESULT BRIDGE_RED.lean rc=1 errors=5 sorry=0 secs=213 axioms=none
+## run_bridge_s49b.log
+RESULT BRIDGE.lean rc=0 errors=0 sorry=0 secs=175 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound] 
+RESULT BRIDGE_RED.lean rc=1 errors=1 sorry=0 secs=227 axioms=none

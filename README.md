@@ -289,6 +289,28 @@ r >= 23); only the r = 13 statement is in Lean. The proof glues a 20-term and tw
 (each checked by a kernel-evaluated subset-sum computation) along two explicit homomorphisms. Details, red controls,
 the certificate and the build script are in `davenport-c6-13/README.md`.
 
+## 8. Covering arrays from sequence-covering perfect hash families, checked in Lean 4 with Mathlib (`covering-arrays/`)
+
+Added 12 December 2026. Three covering arrays, each a Lean 4 theorem depending only on the standard axioms
+`[propext, Classical.choice, Quot.sound]`:
+
+| array | built from | theorem |
+|---|---|---|
+| CA(9583; 4, 62, 7) | SCPHF, t = 4, q = 7, 4 rows, 62 columns | `apply/CA_SCPHF_4_7_4_62.lean` |
+| CA(1351; 3, 234, 7) | SCPHF, t = 3, q = 7, 4 rows, 234 columns | `apply/CA_SCPHF_3_7_4_234.lean` |
+| CA(605; 3, 247, 5) | SCPHF, t = 3, q = 5, 5 rows, 247 columns | `apply/CA_SCPHF_3_5_5_247.lean` |
+
+How it is checked. `split/<name>/` holds the certificate: the columns (`D.lean`), leaf files `L*.lean` that each check
+one part of the t-subsets of columns, and `G.lean`, which glues the leaves into the SCPHF property. `BRIDGE.lean`
+(t = 3) and `BRIDGE4.lean` (t = 4) prove once, for every prime q, that an SCPHF over Z_q with n rows gives a
+CA(n(q^t - q) + q; t, K, q) (explicit Cramer solution over `ZMod q`); the files in `apply/` instantiate the bridge.
+Red controls fail as they must (rc = 1): `BRIDGE_RED.lean`, `BRIDGE4_RED.lean` (collinear columns) and the red
+certificate `split/SCPHF_4_7_4_62_RED` (leaf `L0000` fails). Build RESULT lines: `RESULTS_20261212.log`.
+
+Rebuild (Lean v4.35.0 with Mathlib), inside a Mathlib project:
+`LEAN_PATH=$(lake env printenv LEAN_PATH):covering-arrays:covering-arrays/split/<name> lean -o X.olean X.lean`
+for `SCPHF`, `BRIDGE`, `BRIDGE4`, then `split/<name>/D`, the `L*` leaves and `G`, then `apply/CA_<name>.lean`.
+
 ## Cite
 
 See `CITATION.cff`. Corrections welcome: arhan@quantavane.com.
