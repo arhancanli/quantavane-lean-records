@@ -1,0 +1,26 @@
+START srg Sat Dec 12 14:32:15 +04 2026
+RESULT SRG/Common rc=0 errors=0 peakMB=412 sec=0 
+RESULT SRG/Gewirtz rc=0 errors=0 peakMB=2032 sec=17 depends on axioms: [propext, Quot.sound] 
+END srg Sat Dec 12 14:32:32 +04 2026
+START srg Sat Dec 12 14:41:48 +04 2026
+RESULT SRG/M22 rc=0 errors=0 peakMB=4110 sec=147 depends on axioms: [propext, Quot.sound] 
+RESULT SRG/HS rc=1 errors=0 peakMB=6883 sec=117 
+RESULT SRG/RHS rc=1 errors=1 peakMB=396 sec=1 depends on axioms: [propext, sorryAx, Quot.sound] 
+END srg Sat Dec 12 14:46:13 +04 2026
+START srg Sat Dec 12 14:50:14 +04 2026
+RESULT SRG/Split rc=0 errors=0 peakMB=407 sec=0 
+RESULT SRG/HSD rc=0 errors=0 peakMB=399 sec=1 
+RESULT SRG/HSB0 rc=0 errors=0 peakMB=1340 sec=11 
+RESULT SRG/HSB1 rc=0 errors=0 peakMB=1334 sec=14 
+RESULT SRG/HSB2 rc=0 errors=0 peakMB=1321 sec=13 
+RESULT SRG/HSB3 rc=0 errors=0 peakMB=1301 sec=12 
+RESULT SRG/HSB4 rc=0 errors=0 peakMB=1284 sec=12 
+RESULT SRG/HSB5 rc=0 errors=0 peakMB=1293 sec=14 
+RESULT SRG/HSB6 rc=0 errors=0 peakMB=1300 sec=13 
+RESULT SRG/HSB7 rc=0 errors=0 peakMB=1178 sec=24 
+RESULT SRG/HSB8 rc=0 errors=0 peakMB=1243 sec=34 
+RESULT SRG/HSB9 rc=0 errors=0 peakMB=1298 sec=14 
+RESULT SRG/HS rc=0 errors=0 peakMB=402 sec=0 depends on axioms: [propext, Quot.sound] 
+RESULT SRG/RHSD rc=0 errors=0 peakMB=399 sec=0 
+RESULT SRG/RHSB0 rc=1 errors=1 peakMB=386 sec=0 
+END srg Sat Dec 12 14:52:56 +04 2026
