@@ -87,7 +87,8 @@ Nineteen binary codes, each with fewer words than the upper bound in Kéri's Tab
 | K22_4S | 22 | 4 | 1408 | 553 <= K(22,4) <= 1536 |
 | K26_5A | 26 | 5 | 4056 | 981 <= K(26,5) <= 4096 |
 | K28_6A | 28 | 6 | 3328 | 663 <= K(28,6) <= 3584 |
-| K16_3 | 16 | 3 | 190 | 115 <= K(16,3) <= 192 |
+| K16_3B | 16 | 3 | 187 | 115 <= K(16,3) <= 192 |
+| K16_3 | 16 | 3 | 190 (superseded by K16_3B) | 115 <= K(16,3) <= 192 |
 | K24_8A | 24 | 8 | 48 | 18 <= K(24,8) <= 64 |
 | K26_9A | 26 | 9 | 48 | 16 <= K(26,9) <= 56 |
 | K28_10A | 28 | 10 | 48 | 15 <= K(28,10) <= 56 |
@@ -140,12 +141,15 @@ the covering statement; it also has sanity theorems (repetition code, Hamming [7
   Normality (every x has d(x, C^0) + d(x, C^1) <= 2R+1) is checked by `nchk`, proved sound in `normal_of_nchk`.
   K26_5A: C1 = a second K(15,3) code with 104 words, C2 = a K(12,2) code with 78 words; K28_6A: the same C1 and a
   K(14,3) code with 64 words. `<name>_card` states the length of the list (4056 and 3328) and that every word is
-  < 2^n. Distinctness of the words is checked by `check_words.py`, not in Lean. A list of that length that covers
+  < 2^n. Distinctness of the words is checked by `check_words.py` and in Lean (`ADSNodup_<name>.lean`, below). A list of that length that covers
   already gives K(n,R) <= length, so the bound does not need it. The red controls are C1 with one word deleted and
   C2 with radius R2-1: the kernel refuses both normality claims.
 - K16_3 (190 words, `codes/K2_16_3/K16_3L_230877172_M190.txt`; table upper bound 192 from Hämäläinen, Honkala,
   Litsyn and Östergård, 1995) is checked directly like K17_3, with distinctness in `K16_3_card`. Found by the matrix
   method (lifting from a 12 x 16 to a 16 x 16 matrix).
+- K16_3B (187 words, `codes/K2_16_3/K16_3N_352915320_M187.txt`) supersedes K16_3: the same direct check, with
+  distinctness in `K16_3B_card`; red controls (one word deleted, radius 2) refused. Found by the matrix method
+  (lifting chain from 13 x 16 to 16 x 16).
 - Normality of long codes in pieces (`lean/CovNSplit.lean`, proved once): for a fixed value v of the last k
   coordinates, `nck m k R i v l` checks on 2^m-bit sets that every word with those last coordinates has
   d(x, C^0) + d(x, C^1) <= 2R+1 (C^b = codewords with coordinate i equal to b), and `normal_of_chunks` joins the 2^k
@@ -160,6 +164,12 @@ the covering statement; it also has sanity theorems (repetition code, Hamming [7
   are consequences of the three base codes (the same construction that gives many of the table's own entries). Each
   `<name>_card` states the list length and that every word is < 2^n; `check_words.py` checks distinctness and that
   each word file equals the Lean list. Red controls: the repetition code at radius one less.
+- Distinctness of ADS words in Lean (`lean/CovADSNodup.lean`, proved once): `ads_nodup` shows that `ads a C1 C2` has
+  no repeated word when C1 and C2 have none and every word of C1 is < 2^(a+1) (a join word gives back C2's word by
+  a shift, the low a bits of C1's word, and its bit a through the compatibility condition).
+  `lean/ADSNodup_<name>.lean` proves `<name>_size` (length and no repeated word) for K24_8A, K26_5A, K26_9A, K27_8A,
+  K28_10A, K28_6A, K29_9A and K31_10A. Red control `ADSNodup_RED.lean` (C2 listed twice) is refused. For K30_9A and
+  K32_10A distinctness is so far checked by `check_words.py` only.
 - Re-check: `covering-codes/check.sh ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean` (about 12 minutes, most of it the 16 K28_8NS chunk files of about 35 s each; K21_4 needs about 8 GB of
   memory, the others under 1 GB).
 

@@ -101,3 +101,16 @@ lean/K30_9A.lean	1af5c00fe8e5746874ae27b13906adbbbdae087ea240f6e236450e5a1e1d386
 lean/K30_9A_RED_r.lean	c1de13bc95945b692b126b84ce2031bb016c8b2ca608d5a5e5ee22e24354c830	RESULT K30_9A_RED_r.lean rc=1 errors=1 sec=0 peakMB=386
 lean/K32_10A.lean	4d046599b7ba4532e25606b18858d585daac1eed3491e04b0db41f78c4b49ba8	RESULT K32_10A.lean rc=0 errors=0 sec=1 peakMB=410  axioms: [propext, Classical.choice, Quot.sound] axioms: [propext]
 lean/K32_10A_RED_r.lean	0a66be664f62437d97f534238d4cad36a8946cf632d9a20b6fd742d0fe417888	RESULT K32_10A_RED_r.lean rc=1 errors=1 sec=0 peakMB=386
+lean/CovADSNodup.lean	792f8eb60b5149947fb708473ea363d39ae57e89a16bc3c4bb40f92cae0493a9	RESULT CovADSNodup.lean rc=0 errors=0 sec=1 peakMB=409  axioms: [propext, Quot.sound]
+lean/K16_3B.lean	5629a52cb6bd48a9f6a887eda374238e4155c6de5395a367f346ca35caad909f	RESULT K16_3B.lean rc=0 errors=0 sec=1 peakMB=820  axioms: [propext, Classical.choice, Quot.sound] does not depend on any axioms
+lean/K16_3B_RED_del.lean	f0b3096dc5b57acb7d7863c89c6e015d092625061da78abfcfb65dbd27ad9421	RESULT K16_3B_RED_del.lean rc=1 errors=1 sec=1 peakMB=400
+lean/K16_3B_RED_r.lean	4f143f3655f4403a1b0d41e76d0007531d7cfcf2a3267ee213731f3e6eda6c36	RESULT K16_3B_RED_r.lean rc=1 errors=1 sec=1 peakMB=399
+lean/ADSNodup_K24_8A.lean	a37410a7c8dc11635dc8f77c62dd8a8b3fe2a79076bc85afd2a399f1a94c98da	RESULT ADSNodup_K24_8A.lean rc=0 errors=0 sec=0 peakMB=415  axioms: [propext, Quot.sound]
+lean/ADSNodup_K26_5A.lean	ac176754b7da9307cd870a9f7577f1cec071b60e89fcacaebbbba46c21b9de36	RESULT ADSNodup_K26_5A.lean rc=0 errors=0 sec=1 peakMB=519  axioms: [propext, Quot.sound]
+lean/ADSNodup_K26_9A.lean	898f3f966f2987ecc3c427f306338a5bec46628860e166bd9ce4c3c14fa597e8	RESULT ADSNodup_K26_9A.lean rc=0 errors=0 sec=1 peakMB=415  axioms: [propext, Quot.sound]
+lean/ADSNodup_K27_8A.lean	8ee1d2e7e1edb9d67a6a36d8f979d21494dcabfd6117d2343dccfa1132fd0b51	RESULT ADSNodup_K27_8A.lean rc=0 errors=0 sec=2 peakMB=826  axioms: [propext, Quot.sound]
+lean/ADSNodup_K28_10A.lean	0de55ba13b443e9d0b977cfa3eb400d4a14fd96b5d6533d68fa3df49d24cf823	RESULT ADSNodup_K28_10A.lean rc=0 errors=0 sec=0 peakMB=415  axioms: [propext, Quot.sound]
+lean/ADSNodup_K28_6A.lean	66c23586d6bae229cdc0f825432d650f7cb065fad5ec31da5a414a205c9c91f7	RESULT ADSNodup_K28_6A.lean rc=0 errors=0 sec=2 peakMB=520  axioms: [propext, Quot.sound]
+lean/ADSNodup_K29_9A.lean	b9af66ee9d0a53abf7a16ece1abf5c904ab3cc9fa5b41c9c0f20a1c4416d8926	RESULT ADSNodup_K29_9A.lean rc=0 errors=0 sec=1 peakMB=827  axioms: [propext, Quot.sound]
+lean/ADSNodup_K31_10A.lean	de13f9331930fc2ba971dc2ab6357163f62b45d380c7ed8158c1846db25a4efa	RESULT ADSNodup_K31_10A.lean rc=0 errors=0 sec=1 peakMB=827  axioms: [propext, Quot.sound]
+lean/ADSNodup_RED.lean	19b1165cb498b8ae1ad038f6491f1989ca109fe797fa93aeeb08dc10bbc56544	RESULT ADSNodup_RED.lean rc=1 errors=1 sec=1 peakMB=394
