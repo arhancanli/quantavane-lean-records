@@ -46,3 +46,15 @@ Not claimed: width-5 subblock entries (their kernel builds stopped abnormally, 1
 OEIS terms beyond those listed.
 
 License: CC BY 4.0.
+
+## Added 13 Dec 2026: transposed strips and "nondecreasing" rules
+
+* `lib/QVLocalT.lean`: many entries are stated as `K X n` arrays (K rows fixed). `cntT q t2 t3 k n` counts the
+  `k X n` arrays obeying `LocRule t2 t3` with the tests read in that orientation; `cntT_eq` proves it equals the
+  `n X k` count under the transposed windows, and `locT_sound` gives every claimed recurrence and every listed term.
+  Family `local-transposed/` (A297315, A297339).
+* Family `local-nd/` (A250461, A250576): "nondecreasing F in the i direction and nondecreasing G in the j direction";
+  every consecutive pair of the rule lies in one 2 X 2 subblock, so it is a `QVLocal.LocRule` with `t3` true.
+* Generator `gen/gen_loc3.py`: program A brute-forces arrays from the name (for transposed entries also in the
+  original orientation), program V is the transfer count; both must equal the OEIS terms before a file is written.
+  Each entry has a planted red (`red/`, first term + 1) that fails to build. RESULT lines: `RESULTS.log`.

@@ -95,7 +95,13 @@ RESULT A207584 rc=0 errors=0 sorry=0 secs=21 peakMB=3217 axioms=dependsonaxioms:
 RESULT A207584_RED rc=1 errors=1 sorry=0 secs=39 peakMB=3146 axioms=none
 RESULT A207590 rc=0 errors=0 sorry=0 secs=19 peakMB=3154 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
 RESULT A207590_RED rc=1 errors=1 sorry=0 secs=12 peakMB=1994 axioms=none
-## run_lib1.log + run_inst2.log
+## run_v1.log + run_v2.log + run_v3.log + run_v4.log + run_v5.log + run_v6.log
+RESULT QVValid rc=0 errors=0 sorry=0 secs=4 peakMB=1526 axioms=none
+RESULT A185461 rc=0 errors=0 sorry=0 secs=26 peakMB=2878 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A185461_RED rc=1 errors=1 sorry=0 secs=45 peakMB=2826 axioms=none
+RESULT A185763 rc=0 errors=0 sorry=0 secs=43 peakMB=2271 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A185763_RED rc=1 errors=1 sorry=0 secs=42 peakMB=2670 axioms=none
+## run_lib1.log + run_inst1.log + run_inst2.log
 RESULT QVLocal rc=0 errors=0 sorry=0 secs=3 peakMB=1545 axioms=none
 RESULT A183625 rc=0 errors=0 sorry=0 secs=10 peakMB=2027 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
 RESULT A183625_RED rc=1 errors=1 sorry=0 secs=9 peakMB=1888 axioms=none
@@ -105,3 +111,15 @@ RESULT A297817 rc=0 errors=0 sorry=0 secs=8 peakMB=1597 axioms=dependsonaxioms:[
 RESULT A297817_RED rc=1 errors=1 sorry=0 secs=3 peakMB=1562 axioms=none
 RESULT A326100 rc=0 errors=0 sorry=0 secs=15 peakMB=2196 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
 RESULT A326100_RED rc=1 errors=1 sorry=0 secs=20 peakMB=2240 axioms=none
+## run_inst1.log
+RESULT QVLocalT rc=0 errors=0 sorry=0 secs=3 peakMB=1482 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A297315 rc=0 errors=0 sorry=0 secs=4 peakMB=1598 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A297315_RED rc=1 errors=1 sorry=0 secs=6 peakMB=1547 axioms=none
+RESULT A297339 rc=0 errors=0 sorry=0 secs=5 peakMB=1564 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A297339_RED rc=1 errors=1 sorry=0 secs=4 peakMB=1548 axioms=none
+## run_inst1.log
+RESULT QVLocalT rc=0 errors=0 sorry=0 secs=3 peakMB=1482 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A250461 rc=0 errors=0 sorry=0 secs=4 peakMB=1536 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A250461_RED rc=1 errors=1 sorry=0 secs=4 peakMB=1491 axioms=none
+RESULT A250576 rc=0 errors=0 sorry=0 secs=3 peakMB=1511 axioms=dependsonaxioms:[propext,Classical.choice,Quot.sound]
+RESULT A250576_RED rc=1 errors=1 sorry=0 secs=3 peakMB=1491 axioms=none
