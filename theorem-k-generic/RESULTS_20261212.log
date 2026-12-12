@@ -1,0 +1,6 @@
+START Sat Dec 12 15:18:39 +04 2026
+RESULT TKGen rc=0 errors=0 peakMB=559 sec=3 'TKG.theoremK' depends on axioms: [propext, Classical.choice, Quot.sound] 'TKG.theoremK_field' depends on axioms: [propext, Classical.choice, Quot.sound] 'TKG.field_of_noncube' depends on axioms: [propext, Classical.choice, Quot.sound] 
+RESULT TKG4 rc=0 errors=0 peakMB=423 sec=0 'TKG4.theoremK_q4' depends on axioms: [propext, Classical.choice, Quot.sound] 'TKG4.field_q4' depends on axioms: [propext, Classical.choice, Quot.sound] 
+RESULT RedChar rc=1 errors=11 peakMB=515 sec=1 'TKG.theoremK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] 'TKG.theoremK_field' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] 'TKG.field_of_noncube' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] 
+RESULT RedCube rc=1 errors=3 peakMB=546 sec=3 'TKG.theoremK' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] 'TKG.theoremK_field' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] 'TKG.field_of_noncube' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] 
+END Sat Dec 12 15:18:46 +04 2026
