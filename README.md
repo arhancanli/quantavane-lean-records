@@ -260,6 +260,23 @@ problem, not a resolution. No `sorry`, no `native_decide`; `#print axioms` gives
   every two points lie on exactly one line, line loads 1..4, the reds, the quadrilateral; prints `RESULT PASS`).
 - `erdos-1159/RESULTS.txt`: sha256 of each file and the RESULT lines of our run, verbatim.
 
+### 6b. The same for the projective plane of order 11 (`erdos-1159/Erdos1159PG11.lean`)
+
+Added 12 December 2026. Same file pattern for the cyclic plane of order 11 (points Z/133, lines D + j for the Singer
+difference set D = {12, 30, 34, 39, 45, 64, 96, 108, 122, 124, 125, 132}, built from the trace-0 plane of GF(11^3)).
+Here neither subgroup (the multiples of 7, or of 19) meets every line, so S
+is an explicit 21-point set found by an exact constraint solver (OR-Tools CP-SAT):
+S = {0, 18, 20, 23, 29, 30, 46, 53, 54, 56, 58, 62, 68, 71, 96, 97, 98, 99, 105, 113, 132}. Every line meets S in 1 to 4
+points. A cap-4 witness for order 11 was already reported by others (Plasma); what is new here is the kernel-checked
+Lean proof on Mathlib's `Configuration.ProjectivePlane`. Whether C = 3 is possible for this plane is open to us (the
+solver returned UNKNOWN in 45 s).
+
+- Re-check: `sh erdos-1159/check_pg11.sh /path/to/a/Mathlib-project-on-Lean-v4.35.0`. Red 1 claims every line meets S in
+  at most 3 points; red 2 replaces 132 by 133 in D. Both must fail.
+- Independent second check in plain Python: `python3 erdos-1159/check1159_pgq.py erdos-1159/Erdos1159PG11.lean 4` (reads D
+  and S from the Lean text; every two points on exactly one line; loads 1..4; prints `RESULT PASS`).
+- `erdos-1159/RESULTS_PG11.txt`: sha256 of each file and the RESULT lines of our run, verbatim.
+
 ## Cite
 
 See `CITATION.cff`. Corrections welcome: arhan@quantavane.com.

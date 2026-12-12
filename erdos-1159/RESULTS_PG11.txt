@@ -1,0 +1,21 @@
+# Erdos 1159, C = 4, cyclic plane of order 11: our run of 12 Dec 2026 (Lean v4.35.0, Mathlib project of the lab)
+0aa5cd23f190bdebc86faf176f4b54df162e2d261b8ffcd3b59e97ca550365ce  Erdos1159PG11.lean
+41c1acda4363191df43bd40c9aa8bacc22e61730d4e58e10e692e791798a6781  check1159_pgq.py
+ecc00f53e1cda056f2ea4e9a982424f609dfbb6dcf18560dd5a6e80815b34ff0  check_pg11.sh
+--- green (build_pg11_try1.log)
+START Sat Dec 12 14:21:37 +04 2026
+forbidden tokens: 0
+exit green 0
+'Erdos1159PG11.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1159PG11.erdos_1159_pg11_C4' depends on axioms: [propext, Classical.choice, Quot.sound]
+      336.24 real        13.36 user        10.40 sys
+1
+--- reds (build_pg11_reds.log; the reds of try 1 were cut by a time limit and are not counted)
+R1.lean:125:2: error: Tactic `decide` proved that the proposition
+R1.lean:134:2: error: Type mismatch
+exit red1 1 (must be nonzero)
+R2.lean:37:2: error: Tactic `decide` proved that the proposition
+R2.lean:41:2: error: Tactic `decide` proved that the proposition
+exit red2 1 (must be nonzero)
+--- python3 check1159_pgq.py Erdos1159PG11.lean 4
+RESULT PASS q=11 N=133 |S|=21 pairs_once=True loads min=1 max=4 (C=4)
