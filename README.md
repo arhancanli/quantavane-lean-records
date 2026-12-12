@@ -72,7 +72,7 @@ certified by two programs for s <= 48. This folder checks one block of it in Lea
 
 ## 4. Binary covering codes checked in Lean 4 (`covering-codes/`)
 
-Nineteen binary codes, each with fewer words than the upper bound in Kéri's Tables for Bounds on Covering Codes
+Twenty-one binary codes (one per table cell; earlier codes we superseded are kept and marked), each with fewer words than the upper bound in Kéri's Tables for Bounds on Covering Codes
 (binary table old.sztaki.hu/~keri/codes/2_tables.pdf, file dated 15 October 2009; the site was last updated in 2011); K(n,R) is the least size of a binary code of length n with covering radius R:
 
 | file | n | R | words | Kéri's table |
@@ -101,6 +101,21 @@ Nineteen binary codes, each with fewer words than the upper bound in Kéri's Tab
 | K31_10A | 31 | 10 | 192 | 37 <= K(31,10) <= 224 |
 | K30_9A | 30 | 9 | 256 | 61 <= K(30,9) <= 384 |
 | K32_10A | 32 | 10 | 256 | 53 <= K(32,10) <= 384 |
+| K25_7NS | 25 | 7 | 192 | 60 <= K(25,7) <= 224 |
+| K28_8NS | 28 | 8 | 256 | 73 <= K(28,8) <= 384 |
+
+K25_7NS and K28_8NS prove normality with radius R (at coordinate 0), which implies covering radius at most R: `lean/K25_7NS.lean`
+joins 256 chunks in `K25_7NS_c0.lean` to `K25_7NS_c7.lean`, `lean/K28_8NS.lean` joins 2048 chunks in `K28_8NS_c0.lean` to
+`K28_8NS_c15.lean` (word lists in `K25_7NS_D.lean`, `K28_8NS_D.lean`; words in `codes/K2_25_7/K2_25_7_642514219_M192.txt`,
+`codes/K2_28_8/K2_28_8_684660751_M256.txt`). RESULT lines of our run (`RESULTS.tsv`):
+
+    RESULT K25_7NS.lean rc=0 errors=0 sec=1 peakMB=417  axioms: [propext, Classical.choice, Quot.sound]
+    RESULT K28_8NS.lean rc=0 errors=0 sec=3 peakMB=568  axioms: [propext, Classical.choice, Quot.sound]
+    RESULT K25_7NS_RED_del.lean rc=1 errors=1   RESULT K25_7NS_RED_r.lean rc=1 errors=1   (red controls refused)
+    RESULT K28_8NS_RED_del.lean rc=1 errors=1   RESULT K28_8NS_RED_r.lean rc=1 errors=1   (red controls refused)
+
+K25_7 is 3 cosets of a linear [25,6] code; K28_8 is a coset of a linear [28,8] code. They are also the base codes of
+K27_8A, K29_9A, K31_10A and K30_9A, K32_10A above.
 
 Each `lean/<name>.lean` proves `<name>_card` (the list has that many distinct words, all < 2^n) and
 `<name>_covering` (every y < 2^n is within distance R of a word of the list). For K(17,3):
@@ -121,7 +136,7 @@ the covering statement; it also has sanity theorems (repetition code, Hamming [7
 - Core Lean 4 v4.35.0 only (no Mathlib); `decide +kernel`, no `native_decide`, no `sorry`; axioms printed:
   [propext, Classical.choice, Quot.sound]. Build: 4 s, 1.6 GB.
 - Red controls, both refused by the kernel: `K17_3_RED_del.lean` (one word deleted, radius 3) and `K17_3_RED_r.lean`
-  (all 316 words, radius 2); the same two red controls for each of the other four codes, all refused.
+  (all 316 words, radius 2); the same two red controls for each of the other codes, all refused.
 - `covering-codes/RESULTS.tsv`: sha256 of each Lean file and the RESULT line of our run, verbatim.
 - A second, independent check in plain Python: `cd covering-codes && python3 check_words.py` (marks the radius-R
   ball of every word, for the first fifteen codes, numpy dilation for n = 24 to 28; for K29_9A, K31_10A, K30_9A and
